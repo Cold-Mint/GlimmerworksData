@@ -1,0 +1,12 @@
+seed_offset = 400
+octaves = 3
+frequency = 0.003
+lacunarity = 2.0
+gain = 0.5
+weighted_strength = 0.0
+ping_pong_strength = 2.0
+cellular_jitter = 1.0
+noise_type = "perlin"
+fractal_type = "fbm"
+cellular_distance_function = "euclidean_sq"
+cellular_return_type = "distance"

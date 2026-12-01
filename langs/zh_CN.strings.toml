@@ -1,3 +1,7 @@
 ﻿[[string]]
 resource_id = "dimension_prime"
 value = "原始"
+
+[[string]]
+resource_id = "biome_plains"
+value = "平原"
