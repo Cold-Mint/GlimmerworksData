@@ -3,36 +3,36 @@ min_peak_ratio = 0.2
 max_peak_ratio = 0.55
 
 [display_name]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "dimension_prime"
 resource_type = "strings"
 
 [elevation_noise]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "prime_elevation"
 resource_type = "noise"
 
 [humidity_noise]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "prime_humidity"
 resource_type = "noise"
 
 [temperature_noise]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "prime_temperature"
 resource_type = "noise"
 
 [weirdness_noise]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "prime_weirdness"
 resource_type = "noise"
 
 [erosion_noise]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "prime_erosion"
 resource_type = "noise"
 
 [[biomes]]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "plains"
 resource_type = "biome"
