@@ -1,2 +1,5 @@
 id = "glimmerworks"
 min_game_version = 3
+
+[[pack_dependencies]]
+pack_id = "@core"

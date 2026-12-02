@@ -5,3 +5,7 @@ value = "Prime"
 [[string]]
 resource_id = "biome_plains"
 value = "Plains"
+
+[[string]]
+resource_id = "dirt"
+value = "Dirt"

@@ -1,0 +1,13 @@
+type = "random"
+layer = 4
+seed_offset = 1024
+
+[[tiles]]
+resource_type = "tile"
+target_pack_id = "@core"
+resource_id = "air_decoration"
+
+[[tiles]]
+resource_type = "tile"
+target_pack_id = "@core"
+resource_id = "void_decoration"

@@ -1,0 +1,11 @@
+tile_layer_type = 8
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "dirt"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "@core"
+resource_id = "dirt"
+resource_type = "material"

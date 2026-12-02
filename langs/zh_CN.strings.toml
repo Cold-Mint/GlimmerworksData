@@ -5,3 +5,7 @@ value = "原始"
 [[string]]
 resource_id = "biome_plains"
 value = "平原"
+
+[[string]]
+resource_id = "dirt"
+value = "泥土"
