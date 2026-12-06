@@ -1,4 +1,4 @@
-recipe_group = "workbench"
+recipe_group = "hand"
 
 # Matches any item tagged "wood" (for example oak_item).
 [[inputs]]
