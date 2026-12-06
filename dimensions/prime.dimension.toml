@@ -36,3 +36,8 @@ resource_type = "noise"
 target_pack_id = "{@packId}"
 resource_id = "plains"
 resource_type = "biome"
+
+[[structures]]
+target_pack_id = "{@packId}"
+resource_id = "oak_tree"
+resource_type = "structure"

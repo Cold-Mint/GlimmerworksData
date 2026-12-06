@@ -1,0 +1,16 @@
+recipe_group = "furnace"
+
+# Delayed recipe: takes 50 ticks (2 seconds at 25 ticks per second).
+craft_time_ticks = 50
+
+[[inputs]]
+tag = "stone"
+count = 4
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "large_block_item"
+resource_type = "item"

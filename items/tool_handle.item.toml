@@ -1,0 +1,13 @@
+item_type = "composable"
+tags = ["tool_part", "handle"]
+max_ability_slots = 2
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "tool_handle"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "tool_handle"
+resource_type = "material"

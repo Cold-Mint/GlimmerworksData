@@ -1,0 +1,20 @@
+item_type = "ability"
+tags = ["tool", "mining"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "hammer"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "hammer"
+resource_type = "material"
+
+[ability]
+type = "mining"
+mineable_layers = 5
+mining_range = 4.5
+mining_efficiency = 1.25
+cooldown_ms = 260
+can_use_alone = true

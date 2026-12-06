@@ -9,3 +9,67 @@ value = "Plains"
 [[string]]
 resource_id = "dirt"
 value = "Dirt"
+
+[[string]]
+resource_id = "oak"
+value = "Oak"
+
+[[string]]
+resource_id = "oak_leaf"
+value = "Oak Leaves"
+
+[[string]]
+resource_id = "oak_item"
+value = "Oak"
+
+[[string]]
+resource_id = "large_block"
+value = "Large Block"
+
+[[string]]
+resource_id = "large_block_item"
+value = "Large Block"
+
+[[string]]
+resource_id = "pickaxe"
+value = "Pickaxe"
+
+[[string]]
+resource_id = "hammer"
+value = "Hammer"
+
+[[string]]
+resource_id = "dirt_item"
+value = "Dirt"
+
+[[string]]
+resource_id = "tool_handle"
+value = "Tool Handle"
+
+[[string]]
+resource_id = "continue_game"
+value = "Continue Game"
+
+[[string]]
+resource_id = "backpack"
+value = "Backpack"
+
+[[string]]
+resource_id = "backpack_hint"
+value = "Click a slot to move items to/from the selected hotbar slot."
+
+[[string]]
+resource_id = "workbench"
+value = "Workbench"
+
+[[string]]
+resource_id = "workbench_item"
+value = "Workbench"
+
+[[string]]
+resource_id = "furnace"
+value = "Furnace"
+
+[[string]]
+resource_id = "furnace_item"
+value = "Furnace"

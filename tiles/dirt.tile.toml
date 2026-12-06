@@ -1,4 +1,6 @@
 tile_layer_type = 8
+collision_mask = 15
+hardness = 80.0
 
 [display_name]
 target_pack_id = "{@packId}"
@@ -9,3 +11,8 @@ resource_type = "strings"
 target_pack_id = "{@packId}"
 resource_id = "dirt"
 resource_type = "material"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "dirt"
+resource_type = "loot_table"

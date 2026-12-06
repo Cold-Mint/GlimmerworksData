@@ -1,0 +1,20 @@
+tile_layer_type = 8
+collision_mask = 15
+hardness = 240.0
+width = 3
+height = 3
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "large_block"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "large_block"
+resource_type = "material"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "large_block"
+resource_type = "loot_table"

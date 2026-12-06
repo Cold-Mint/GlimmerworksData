@@ -1,0 +1,18 @@
+recipe_group = "workbench"
+
+# Inputs are matched by item tags; outputs are fixed item references.
+[[inputs]]
+tag = "wood"
+count = 1
+
+[[inputs]]
+tag = "stone"
+count = 2
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "pickaxe"
+resource_type = "item"

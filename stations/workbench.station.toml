@@ -1,0 +1,6 @@
+recipe_group = "workbench"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "workbench"
+resource_type = "strings"

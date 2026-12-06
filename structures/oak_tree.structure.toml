@@ -1,0 +1,36 @@
+type = "tree"
+priority = 10
+min_trunk_height = 4
+max_trunk_height = 7
+trunk_width = 1
+has_leaves = true
+leaf_radius = 2
+leaf_clusters = 2
+leaf_vertical_spacing = 2
+trunk_layer = 8
+leaves_layer = 4
+
+[trunk_tile]
+target_pack_id = "{@packId}"
+resource_id = "oak"
+resource_type = "tile"
+
+[leaves_tile]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf"
+resource_type = "tile"
+
+[[conditions]]
+target_pack_id = "{@packId}"
+resource_id = "tree_surface"
+resource_type = "structure_condition"
+
+[[conditions]]
+target_pack_id = "{@packId}"
+resource_id = "tree_height"
+resource_type = "structure_condition"
+
+[[conditions]]
+target_pack_id = "{@packId}"
+resource_id = "tree_spacing"
+resource_type = "structure_condition"

@@ -1,0 +1,17 @@
+item_type = "tile"
+tags = ["wood", "log"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "oak_item"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "oak"
+resource_type = "material"
+
+[tile]
+target_pack_id = "{@packId}"
+resource_id = "oak"
+resource_type = "tile"
