@@ -1,0 +1,7 @@
+type = "fill"
+layer = 8
+
+[tile]
+resource_type = "tile"
+target_pack_id = "{@packId}"
+resource_id = "stone"

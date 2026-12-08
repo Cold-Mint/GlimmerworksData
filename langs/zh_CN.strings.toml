@@ -7,6 +7,10 @@ resource_id = "biome_plains"
 value = "平原"
 
 [[string]]
+resource_id = "biome_cave"
+value = "矿洞"
+
+[[string]]
 resource_id = "dirt"
 value = "泥土"
 
@@ -71,5 +75,117 @@ resource_id = "furnace"
 value = "熔炉"
 
 [[string]]
+resource_id = "smelt"
+value = "熔炼"
+
+[[string]]
 resource_id = "furnace_item"
 value = "熔炉"
+
+[[string]]
+resource_id = "stone"
+value = "石头"
+
+[[string]]
+resource_id = "stone_item"
+value = "石头"
+
+[[string]]
+resource_id = "stone_wall"
+value = "石墙"
+
+[[string]]
+resource_id = "stone_wall_item"
+value = "石墙"
+
+[[string]]
+resource_id = "copper_ore"
+value = "铜矿石"
+
+[[string]]
+resource_id = "copper_ore_item"
+value = "铜矿石"
+
+[[string]]
+resource_id = "iron_ore"
+value = "铁矿石"
+
+[[string]]
+resource_id = "iron_ore_item"
+value = "铁矿石"
+
+[[string]]
+resource_id = "gold_ore"
+value = "金矿石"
+
+[[string]]
+resource_id = "gold_ore_item"
+value = "金矿石"
+
+[[string]]
+resource_id = "raw_copper"
+value = "粗铜"
+
+[[string]]
+resource_id = "raw_iron"
+value = "粗铁"
+
+[[string]]
+resource_id = "raw_gold"
+value = "粗金"
+
+[[string]]
+resource_id = "copper_ingot"
+value = "铜锭"
+
+[[string]]
+resource_id = "iron_ingot"
+value = "铁锭"
+
+[[string]]
+resource_id = "gold_ingot"
+value = "金锭"
+
+[[string]]
+resource_id = "copper_nugget"
+value = "铜粒"
+
+[[string]]
+resource_id = "iron_nugget"
+value = "铁粒"
+
+[[string]]
+resource_id = "gold_nugget"
+value = "金粒"
+
+[[string]]
+resource_id = "chest"
+value = "箱子"
+
+[[string]]
+resource_id = "chest_item"
+value = "箱子"
+
+[[string]]
+resource_id = "wooden_stick"
+value = "木棍"
+
+[[string]]
+resource_id = "dirt_wall"
+value = "土墙"
+
+[[string]]
+resource_id = "dirt_wall_item"
+value = "土墙"
+
+[[string]]
+resource_id = "grass"
+value = "草方块"
+
+[[string]]
+resource_id = "grass_item"
+value = "草方块"
+
+[[string]]
+resource_id = "oak_wood"
+value = "橡木木板"

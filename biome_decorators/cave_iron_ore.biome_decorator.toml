@@ -1,0 +1,13 @@
+type = "noise_threshold"
+layer = 8
+threshold = 0.72
+
+[noise]
+resource_type = "noise"
+target_pack_id = "{@packId}"
+resource_id = "iron_ore"
+
+[tile]
+resource_type = "tile"
+target_pack_id = "{@packId}"
+resource_id = "iron_ore"

@@ -1,6 +1,46 @@
+# Recipe group shown by this station.
+# 该加工站显示的配方组。
 recipe_group = "furnace"
+recipe_selection = "auto"
+auto_start = true
+
+# Delayed jobs can queue up. The queue stops when the output zone is full.
+# 延迟任务可以排队。输出区已满时队列会停止推进。
+queue_size = 8
+
+# Every operation consumes this many items carrying the fuel tag from the fuel zone.
+# 每次操作都会从燃料区消耗指定数量的、拥有燃料标签的物品。
+fuel_tag = "fuel"
+fuel_count = 1
 
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "furnace"
 resource_type = "strings"
+
+[action_name]
+target_pack_id = "{@packId}"
+resource_id = "smelt"
+resource_type = "strings"
+
+[[zones]]
+id = "input"
+role = "input"
+min_slots = 3
+max_slots = 9
+grow_step = 1
+auto_expand = true
+columns = 3
+
+[[zones]]
+id = "fuel"
+role = "fuel"
+slots = 1
+columns = 1
+accept_tags = ["fuel"]
+
+[[zones]]
+id = "output"
+role = "output"
+slots = 3
+columns = 3

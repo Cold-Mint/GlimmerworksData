@@ -1,6 +1,33 @@
+# Recipe group shown by this station.
+# 该加工站显示的配方组。
 recipe_group = "workbench"
+recipe_selection = "list"
+auto_start = false
 
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "workbench"
 resource_type = "strings"
+
+# Storage zones, in display order. Available roles:
+#   input   - items used to match and consume recipes
+#   fuel    - items consumed by every operation
+#   output  - items produced by recipes
+#   storage - passive storage
+# Input zones may use min_slots/max_slots/auto_expand to grow as they fill.
+# 存储区，按显示顺序排列。可用角色：input、fuel、output、storage。
+# 输入区可以使用 min_slots/max_slots/auto_expand 在填满后自动扩充。
+[[zones]]
+id = "input"
+role = "input"
+min_slots = 3
+max_slots = 9
+grow_step = 1
+auto_expand = true
+columns = 3
+
+[[zones]]
+id = "output"
+role = "output"
+slots = 3
+columns = 3

@@ -1,0 +1,23 @@
+tile_layer_type = 8
+collision_mask = 15
+hardness = 220.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "iron_ore"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "stone"
+resource_type = "material"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "iron_ore"
+resource_type = "material"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "iron_ore"
+resource_type = "loot_table"

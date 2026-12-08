@@ -1,0 +1,14 @@
+recipe_group = "furnace"
+craft_time_ticks = 50
+
+[[inputs]]
+tag = "raw_iron"
+count = 1
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "iron_nugget"
+resource_type = "item"

@@ -37,6 +37,11 @@ target_pack_id = "{@packId}"
 resource_id = "plains"
 resource_type = "biome"
 
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "cave"
+resource_type = "biome"
+
 [[structures]]
 target_pack_id = "{@packId}"
 resource_id = "oak_tree"

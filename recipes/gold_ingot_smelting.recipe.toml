@@ -1,0 +1,14 @@
+recipe_group = "furnace"
+craft_time_ticks = 50
+
+[[inputs]]
+tag = "gold_nugget"
+count = 3
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "gold_ingot"
+resource_type = "item"

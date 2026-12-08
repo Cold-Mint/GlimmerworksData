@@ -1,5 +1,5 @@
 item_type = "tile"
-tags = ["wood", "log"]
+tags = ["wood", "log", "fuel"]
 
 [display_name]
 target_pack_id = "{@packId}"

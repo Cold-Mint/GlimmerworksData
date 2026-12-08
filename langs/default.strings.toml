@@ -7,6 +7,10 @@ resource_id = "biome_plains"
 value = "Plains"
 
 [[string]]
+resource_id = "biome_cave"
+value = "Cave"
+
+[[string]]
 resource_id = "dirt"
 value = "Dirt"
 
@@ -71,5 +75,117 @@ resource_id = "furnace"
 value = "Furnace"
 
 [[string]]
+resource_id = "smelt"
+value = "Smelt"
+
+[[string]]
 resource_id = "furnace_item"
 value = "Furnace"
+
+[[string]]
+resource_id = "stone"
+value = "Stone"
+
+[[string]]
+resource_id = "stone_item"
+value = "Stone"
+
+[[string]]
+resource_id = "stone_wall"
+value = "Stone Wall"
+
+[[string]]
+resource_id = "stone_wall_item"
+value = "Stone Wall"
+
+[[string]]
+resource_id = "copper_ore"
+value = "Copper Ore"
+
+[[string]]
+resource_id = "copper_ore_item"
+value = "Copper Ore"
+
+[[string]]
+resource_id = "iron_ore"
+value = "Iron Ore"
+
+[[string]]
+resource_id = "iron_ore_item"
+value = "Iron Ore"
+
+[[string]]
+resource_id = "gold_ore"
+value = "Gold Ore"
+
+[[string]]
+resource_id = "gold_ore_item"
+value = "Gold Ore"
+
+[[string]]
+resource_id = "raw_copper"
+value = "Raw Copper"
+
+[[string]]
+resource_id = "raw_iron"
+value = "Raw Iron"
+
+[[string]]
+resource_id = "raw_gold"
+value = "Raw Gold"
+
+[[string]]
+resource_id = "copper_ingot"
+value = "Copper Ingot"
+
+[[string]]
+resource_id = "iron_ingot"
+value = "Iron Ingot"
+
+[[string]]
+resource_id = "gold_ingot"
+value = "Gold Ingot"
+
+[[string]]
+resource_id = "copper_nugget"
+value = "Copper Nugget"
+
+[[string]]
+resource_id = "iron_nugget"
+value = "Iron Nugget"
+
+[[string]]
+resource_id = "gold_nugget"
+value = "Gold Nugget"
+
+[[string]]
+resource_id = "chest"
+value = "Chest"
+
+[[string]]
+resource_id = "chest_item"
+value = "Chest"
+
+[[string]]
+resource_id = "wooden_stick"
+value = "Wooden Stick"
+
+[[string]]
+resource_id = "dirt_wall"
+value = "Dirt Wall"
+
+[[string]]
+resource_id = "dirt_wall_item"
+value = "Dirt Wall"
+
+[[string]]
+resource_id = "grass"
+value = "Grass Block"
+
+[[string]]
+resource_id = "grass_item"
+value = "Grass Block"
+
+[[string]]
+resource_id = "oak_wood"
+value = "Oak Planks"

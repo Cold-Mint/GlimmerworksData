@@ -23,5 +23,10 @@ resource_type = "biome_decorator"
 
 [[decorators]]
 target_pack_id = "{@packId}"
+resource_id = "plains_wall_fill"
+resource_type = "biome_decorator"
+
+[[decorators]]
+target_pack_id = "{@packId}"
 resource_id = "plains_background_random"
 resource_type = "biome_decorator"

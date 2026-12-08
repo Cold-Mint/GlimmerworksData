@@ -1,8 +1,9 @@
 recipe_group = "hand"
 
-# Matches any item tagged "wood" (for example oak_item).
+# Hand-craft a tool handle from two wooden sticks.
+# 用两个木棍手工合成工具柄。
 [[inputs]]
-tag = "wood"
+tag = "stick"
 count = 2
 
 [[outputs]]

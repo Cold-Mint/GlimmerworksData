@@ -1,0 +1,14 @@
+# A chest has no recipes, only a passive storage zone.
+# 箱子没有配方，只有一个普通存储区。
+recipe_group = ""
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "chest"
+resource_type = "strings"
+
+[[zones]]
+id = "storage"
+role = "storage"
+slots = 27
+columns = 9

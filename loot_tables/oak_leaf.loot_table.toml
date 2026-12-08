@@ -1,0 +1,14 @@
+# Mining oak leaves drops 0-3 wooden sticks.
+# 挖掘橡树叶掉落 0-3 个木棍。
+rolls_min = 0
+rolls_max = 3
+
+[[entries]]
+min_count = 1
+max_count = 1
+weight = 1.0
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "wooden_stick"
+resource_type = "item"

@@ -1,0 +1,13 @@
+type = "noise_threshold"
+layer = 1
+threshold = 0.3
+
+[noise]
+resource_type = "noise"
+target_pack_id = "{@packId}"
+resource_id = "cave_wall"
+
+[tile]
+resource_type = "tile"
+target_pack_id = "{@packId}"
+resource_id = "stone_wall"

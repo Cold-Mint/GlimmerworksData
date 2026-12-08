@@ -1,0 +1,42 @@
+humidity = 0.5
+temperature = 0.5
+weirdness = 0.5
+erosion = 0.5
+elevation = 0.2
+surface_proximity = 0.0
+strictness_humidity = 1.0
+strictness_temperature = 1.0
+strictness_weirdness = 1.0
+strictness_erosion = 1.0
+strictness_elevation = 0.1
+strictness_surface_proximity = 0.4
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "biome_cave"
+resource_type = "strings"
+
+[[decorators]]
+target_pack_id = "{@packId}"
+resource_id = "cave_ground_fill"
+resource_type = "biome_decorator"
+
+[[decorators]]
+target_pack_id = "{@packId}"
+resource_id = "cave_wall_noise"
+resource_type = "biome_decorator"
+
+[[decorators]]
+target_pack_id = "{@packId}"
+resource_id = "cave_copper_ore"
+resource_type = "biome_decorator"
+
+[[decorators]]
+target_pack_id = "{@packId}"
+resource_id = "cave_iron_ore"
+resource_type = "biome_decorator"
+
+[[decorators]]
+target_pack_id = "{@packId}"
+resource_id = "cave_gold_ore"
+resource_type = "biome_decorator"

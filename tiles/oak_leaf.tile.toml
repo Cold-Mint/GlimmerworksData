@@ -11,3 +11,8 @@ resource_type = "strings"
 target_pack_id = "{@packId}"
 resource_id = "oak_leaf"
 resource_type = "material"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf"
+resource_type = "loot_table"

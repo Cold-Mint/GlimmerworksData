@@ -1,0 +1,12 @@
+item_type = "material"
+tags = ["metal", "nugget", "iron", "iron_nugget"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "iron_nugget"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "iron_nugget"
+resource_type = "material"
