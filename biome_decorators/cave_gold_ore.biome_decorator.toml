@@ -1,11 +1,13 @@
-type = "noise_threshold"
+type = "ore_vein"
 layer = 8
-threshold = 0.74
-
-[noise]
-resource_type = "noise"
-target_pack_id = "{@packId}"
-resource_id = "gold_ore"
+seed_offset = 640
+min_depth = 0.35
+max_depth = 0.8
+size_grows_with_depth = true
+invert_depth = false
+vein_radius = 1.2
+depth_radius_bonus = 1.2
+veins_per_chunk = 1
 
 [tile]
 resource_type = "tile"

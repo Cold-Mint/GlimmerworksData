@@ -8,7 +8,7 @@ leaf_radius = 2
 leaf_clusters = 2
 leaf_vertical_spacing = 2
 trunk_layer = 8
-leaves_layer = 4
+leaves_layer = 8
 
 [trunk_tile]
 target_pack_id = "{@packId}"

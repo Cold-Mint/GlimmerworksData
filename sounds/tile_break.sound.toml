@@ -1,0 +1,9 @@
+volume = 0.8
+spatialized = true
+loop = false
+max_distance = 20.0
+
+[audio]
+target_pack_id = "{@packId}"
+resource_id = "tile_break"
+resource_type = "audio"

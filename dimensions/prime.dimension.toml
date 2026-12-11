@@ -32,6 +32,11 @@ target_pack_id = "{@packId}"
 resource_id = "prime_erosion"
 resource_type = "noise"
 
+[music]
+target_pack_id = "{@packId}"
+resource_id = "main_theme"
+resource_type = "music"
+
 [[biomes]]
 target_pack_id = "{@packId}"
 resource_id = "plains"

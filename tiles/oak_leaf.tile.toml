@@ -1,4 +1,4 @@
-tile_layer_type = 4
+tile_layer_type = 8
 collision_mask = 0
 hardness = 10.0
 

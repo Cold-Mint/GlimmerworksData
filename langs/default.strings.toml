@@ -79,6 +79,34 @@ resource_id = "smelt"
 value = "Smelt"
 
 [[string]]
+resource_id = "player"
+value = "Player"
+
+[[string]]
+resource_id = "slime"
+value = "Slime"
+
+[[string]]
+resource_id = "pistol"
+value = "Pistol"
+
+[[string]]
+resource_id = "head_part"
+value = "Head Part"
+
+[[string]]
+resource_id = "body_part"
+value = "Body Part"
+
+[[string]]
+resource_id = "arm_part"
+value = "Arm Part"
+
+[[string]]
+resource_id = "leg_part"
+value = "Leg Part"
+
+[[string]]
 resource_id = "furnace_item"
 value = "Furnace"
 
@@ -189,3 +217,15 @@ value = "Grass Block"
 [[string]]
 resource_id = "oak_wood"
 value = "Oak Planks"
+
+[[string]]
+resource_id = "creature_editor"
+value = "Creature Editor"
+
+[[string]]
+resource_id = "creature_editor_item"
+value = "Creature Editor"
+
+[[string]]
+resource_id = "creature_capsule"
+value = "Creature Capsule"

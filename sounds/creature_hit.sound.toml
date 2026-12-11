@@ -1,0 +1,9 @@
+volume = 0.85
+spatialized = true
+loop = false
+max_distance = 18.0
+
+[audio]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "audio"

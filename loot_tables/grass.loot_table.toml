@@ -8,5 +8,5 @@ weight = 1.0
 
 [entries.item]
 target_pack_id = "{@packId}"
-resource_id = "grass_item"
+resource_id = "dirt_item"
 resource_type = "item"

@@ -1,0 +1,102 @@
+controller = "player"
+spawnable = false
+max_health = 100.0
+move_speed = 220.0
+jump_speed = 430.0
+gravity = 1200.0
+max_fall_speed = 900.0
+body_size = { x = 12.0, y = 28.0 }
+sprite_size = { x = 12.0, y = 28.0 }
+sprite_z_order = 10
+sprite_color = "#58B4FF"
+
+[[parts]]
+id = "body"
+offset_x = 0.0
+offset_y = 2.0
+width = 12.0
+height = 16.0
+max_health = 50.0
+vital = true
+priority = 0
+sprite_z_order = 10
+
+[parts.item]
+target_pack_id = "{@packId}"
+resource_id = "body_part"
+resource_type = "item"
+
+[[parts.slots]]
+id = "head"
+anchor = "top"
+offset_x = 0.0
+offset_y = 0.0
+accepts = ["head"]
+
+[parts.slots.equipped]
+target_pack_id = "{@packId}"
+resource_id = "human_head"
+resource_type = "part"
+
+[[parts.slots]]
+id = "arm_left"
+anchor = "left"
+offset_x = 1.5
+offset_y = 0.0
+accepts = ["arm"]
+
+[parts.slots.equipped]
+target_pack_id = "{@packId}"
+resource_id = "human_arm"
+resource_type = "part"
+
+[[parts.slots]]
+id = "arm_right"
+anchor = "right"
+offset_x = -1.5
+offset_y = 0.0
+accepts = ["arm"]
+
+[parts.slots.equipped]
+target_pack_id = "{@packId}"
+resource_id = "human_arm"
+resource_type = "part"
+
+[[parts.slots]]
+id = "leg_left"
+anchor = "bottom_left"
+offset_x = 3.0
+offset_y = -3.0
+accepts = ["leg"]
+
+[parts.slots.equipped]
+target_pack_id = "{@packId}"
+resource_id = "human_leg"
+resource_type = "part"
+
+[[parts.slots]]
+id = "leg_right"
+anchor = "bottom_right"
+offset_x = -3.0
+offset_y = -3.0
+accepts = ["leg"]
+
+[parts.slots.equipped]
+target_pack_id = "{@packId}"
+resource_id = "human_leg"
+resource_type = "part"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "player"
+resource_type = "strings"
+
+[hurt_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "sound"
+
+[death_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "sound"

@@ -1,0 +1,7 @@
+volume = 0.55
+loop = true
+
+[audio]
+target_pack_id = "{@packId}"
+resource_id = "main_theme"
+resource_type = "audio"

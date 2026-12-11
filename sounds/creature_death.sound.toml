@@ -1,0 +1,9 @@
+volume = 0.9
+spatialized = true
+loop = false
+max_distance = 20.0
+
+[audio]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "audio"

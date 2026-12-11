@@ -79,6 +79,34 @@ resource_id = "smelt"
 value = "熔炼"
 
 [[string]]
+resource_id = "player"
+value = "玩家"
+
+[[string]]
+resource_id = "slime"
+value = "史莱姆"
+
+[[string]]
+resource_id = "pistol"
+value = "手枪"
+
+[[string]]
+resource_id = "head_part"
+value = "头部"
+
+[[string]]
+resource_id = "body_part"
+value = "躯干"
+
+[[string]]
+resource_id = "arm_part"
+value = "手臂"
+
+[[string]]
+resource_id = "leg_part"
+value = "腿部"
+
+[[string]]
 resource_id = "furnace_item"
 value = "熔炉"
 
@@ -189,3 +217,15 @@ value = "草方块"
 [[string]]
 resource_id = "oak_wood"
 value = "橡木木板"
+
+[[string]]
+resource_id = "creature_editor"
+value = "生物编辑台"
+
+[[string]]
+resource_id = "creature_editor_item"
+value = "生物编辑台"
+
+[[string]]
+resource_id = "creature_capsule"
+value = "生物胶囊"

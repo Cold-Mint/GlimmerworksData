@@ -1,0 +1,7 @@
+item_type = "material"
+tags = ["body_part", "leg"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "leg_part"
+resource_type = "strings"

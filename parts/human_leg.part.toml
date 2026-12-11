@@ -1,0 +1,25 @@
+tags = ["leg"]
+width = 5.0
+height = 10.0
+max_health = 25.0
+vital = false
+priority = 10
+sprite_color = "#58B4FF"
+sprite_z_order = 9
+
+[drop_item]
+target_pack_id = "{@packId}"
+resource_id = "leg_part"
+resource_type = "item"
+
+[[slots]]
+id = "foot"
+anchor = "bottom"
+offset_x = 0.0
+offset_y = 0.0
+accepts = ["foot"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "leg_part"
+resource_type = "strings"

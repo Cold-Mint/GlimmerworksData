@@ -1,0 +1,8 @@
+volume = 0.75
+spatialized = false
+loop = false
+
+[audio]
+target_pack_id = "{@packId}"
+resource_id = "shoot"
+resource_type = "audio"

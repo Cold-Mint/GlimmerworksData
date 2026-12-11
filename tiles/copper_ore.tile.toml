@@ -21,3 +21,13 @@ resource_type = "material"
 target_pack_id = "{@packId}"
 resource_id = "copper_ore"
 resource_type = "loot_table"
+
+[break_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_break"
+resource_type = "sound"
+
+[hit_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_hit"
+resource_type = "sound"

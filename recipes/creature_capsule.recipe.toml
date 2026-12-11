@@ -1,0 +1,17 @@
+recipe_group = "workbench"
+
+[[inputs]]
+tag = "iron_ingot"
+count = 4
+
+[[inputs]]
+tag = "copper_ingot"
+count = 2
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "creature_capsule"
+resource_type = "item"

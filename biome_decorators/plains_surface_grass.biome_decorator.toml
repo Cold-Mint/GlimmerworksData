@@ -1,0 +1,10 @@
+type = "terrain_offset"
+layer = 8
+offset_x = 0
+offset_y = 1
+terrain = "air"
+
+[tile]
+resource_type = "tile"
+target_pack_id = "{@packId}"
+resource_id = "grass"

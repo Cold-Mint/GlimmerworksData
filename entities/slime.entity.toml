@@ -1,0 +1,52 @@
+controller = "none"
+spawnable = true
+max_health = 60.0
+move_speed = 60.0
+jump_speed = 220.0
+gravity = 1200.0
+max_fall_speed = 900.0
+body_size = { x = 14.0, y = 14.0 }
+sprite_size = { x = 14.0, y = 14.0 }
+sprite_z_order = 8
+sprite_color = "#6DBE45"
+
+[[parts]]
+id = "body"
+offset_x = 0.0
+offset_y = 0.0
+width = 14.0
+height = 14.0
+max_health = 60.0
+vital = true
+priority = 0
+tags = ["body"]
+sprite_z_order = 8
+
+[parts.item]
+target_pack_id = "{@packId}"
+resource_id = "body_part"
+resource_type = "item"
+
+# An empty slot demonstrates that every creature follows the same assembly rule.
+# 一个空插槽，用于说明所有生物都遵循同一套装配规则。
+[[parts.slots]]
+id = "core"
+anchor = "center"
+offset_x = 0.0
+offset_y = 0.0
+accepts = ["core"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "slime"
+resource_type = "strings"
+
+[hurt_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "sound"
+
+[death_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "sound"
