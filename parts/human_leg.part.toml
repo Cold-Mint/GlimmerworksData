@@ -10,7 +10,7 @@ sprite_z_order = 9
 [drop_item]
 target_pack_id = "{@packId}"
 resource_id = "leg_part"
-resource_type = "item"
+resource_type = "material_item"
 
 [[slots]]
 id = "foot"

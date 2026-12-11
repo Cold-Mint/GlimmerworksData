@@ -1,0 +1,24 @@
+item_rarity = "Rare"
+tags = ["weapon", "ranged", "tool"]
+damage = 25.0
+projectile_speed = 850.0
+range = 18.0
+cooldown_ticks = 6
+projectile_size = 5.0
+projectile_color = "#FFE066"
+can_use_alone = true
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "pistol"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "tool_handle"
+resource_type = "material"
+
+[shoot_sound]
+target_pack_id = "{@packId}"
+resource_id = "shoot"
+resource_type = "sound"

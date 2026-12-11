@@ -1,0 +1,12 @@
+item_rarity = "Uncommon"
+tags = ["ore", "raw", "iron", "raw_iron"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "raw_iron"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "raw_iron"
+resource_type = "material"

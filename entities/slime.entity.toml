@@ -25,7 +25,7 @@ sprite_z_order = 8
 [parts.item]
 target_pack_id = "{@packId}"
 resource_id = "body_part"
-resource_type = "item"
+resource_type = "material_item"
 
 # An empty slot demonstrates that every creature follows the same assembly rule.
 # 一个空插槽，用于说明所有生物都遵循同一套装配规则。

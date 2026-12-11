@@ -11,4 +11,4 @@ weight = 1.0
 [entries.item]
 target_pack_id = "{@packId}"
 resource_id = "wooden_stick"
-resource_type = "item"
+resource_type = "material_item"

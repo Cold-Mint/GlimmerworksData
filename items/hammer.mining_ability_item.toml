@@ -1,0 +1,17 @@
+item_rarity = "Common"
+tags = ["tool", "mining"]
+mineable_layers = 5
+mining_range = 4.5
+mining_efficiency = 1.25
+cooldown_ticks = 7
+can_use_alone = true
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "hammer"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "hammer"
+resource_type = "material"

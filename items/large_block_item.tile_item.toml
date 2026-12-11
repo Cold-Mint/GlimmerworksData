@@ -1,0 +1,12 @@
+item_rarity = "Common"
+tags = ["stone", "block"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "large_block_item"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "large_block"
+resource_type = "material"

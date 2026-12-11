@@ -1,0 +1,12 @@
+item_rarity = "Common"
+tags = ["station", "workbench"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "workbench_item"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "workbench"
+resource_type = "material"

@@ -1,0 +1,12 @@
+item_rarity = "Common"
+tags = ["metal", "ingot", "copper", "copper_ingot"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "copper_ingot"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "copper_ingot"
+resource_type = "material"

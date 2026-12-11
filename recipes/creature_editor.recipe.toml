@@ -14,4 +14,4 @@ count = 1
 [outputs.item]
 target_pack_id = "{@packId}"
 resource_id = "creature_editor_item"
-resource_type = "item"
+resource_type = "tile_item"

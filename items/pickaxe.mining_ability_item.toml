@@ -1,0 +1,17 @@
+item_rarity = "Common"
+tags = ["tool", "mining"]
+mineable_layers = 8
+mining_range = 5.0
+mining_efficiency = 1.0
+cooldown_ticks = 5
+can_use_alone = true
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "pickaxe"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "pickaxe"
+resource_type = "material"

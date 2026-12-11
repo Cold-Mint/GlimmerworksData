@@ -1,0 +1,12 @@
+item_rarity = "Rare"
+tags = ["metal", "nugget", "gold", "gold_nugget"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "gold_nugget"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "gold_nugget"
+resource_type = "material"

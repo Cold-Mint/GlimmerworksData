@@ -12,4 +12,4 @@ count = 1
 [outputs.item]
 target_pack_id = "{@packId}"
 resource_id = "tool_handle"
-resource_type = "item"
+resource_type = "composable_item"

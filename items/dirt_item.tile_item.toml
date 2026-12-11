@@ -1,0 +1,12 @@
+item_rarity = "Common"
+tags = ["soil", "terrain"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "dirt_item"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "{@packId}"
+resource_id = "dirt"
+resource_type = "material"

@@ -15,4 +15,4 @@ count = 1
 [outputs.item]
 target_pack_id = "{@packId}"
 resource_id = "pickaxe"
-resource_type = "item"
+resource_type = "mining_ability_item"

@@ -10,7 +10,7 @@ sprite_z_order = 11
 [drop_item]
 target_pack_id = "{@packId}"
 resource_id = "head_part"
-resource_type = "item"
+resource_type = "material_item"
 
 [display_name]
 target_pack_id = "{@packId}"

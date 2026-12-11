@@ -9,4 +9,4 @@ weight = 1.0
 [entries.item]
 target_pack_id = "{@packId}"
 resource_id = "raw_copper"
-resource_type = "item"
+resource_type = "material_item"

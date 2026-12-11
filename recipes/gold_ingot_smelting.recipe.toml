@@ -11,4 +11,4 @@ count = 1
 [outputs.item]
 target_pack_id = "{@packId}"
 resource_id = "gold_ingot"
-resource_type = "item"
+resource_type = "material_item"
