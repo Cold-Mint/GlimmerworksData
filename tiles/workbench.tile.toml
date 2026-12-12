@@ -3,15 +3,23 @@ collision_mask = 15
 hardness = 100.0
 
 # Fits the visible workbench texture (14 x 11 pixels inside the 16 x 16 tile).
-collision_offset = { x = 0.0625, y = 0.0 }
-collision_size = { x = 0.875, y = 0.6875 }
 
+[collision_offset]
+x = 0.0625
+y = 0.0
+[collision_size]
+x = 0.875
+y = 0.6875
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "workbench"
 resource_type = "strings"
 
-[[material_list]]
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
 target_pack_id = "{@packId}"
 resource_id = "workbench"
 resource_type = "material"

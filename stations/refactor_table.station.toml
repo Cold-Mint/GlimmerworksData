@@ -1,0 +1,25 @@
+# A station that edits the child modules of a composable item.
+# 用于编辑可组合物品子模块的站台。
+ui = "refactor"
+recipe_group = ""
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "refactor_table"
+resource_type = "strings"
+
+# Slot 0 holds the composable item being edited.
+# 槽位 0 放置正在编辑的可组合物品。
+[[zones]]
+id = "composable"
+role = "storage"
+slots = 1
+columns = 1
+
+# The remaining slots are the draft module slots.
+# 其余槽位是草稿子模块槽。
+[[zones]]
+id = "modules"
+role = "storage"
+slots = 8
+columns = 4

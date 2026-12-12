@@ -229,3 +229,51 @@ value = "Creature Editor"
 [[string]]
 resource_id = "creature_capsule"
 value = "Creature Capsule"
+
+[[string]]
+resource_id = "refactor_table"
+value = "Refactor Table"
+
+[[string]]
+resource_id = "refactor_table_item"
+value = "Refactor Table"
+
+[[string]]
+resource_id = "pickaxe_head_wood"
+value = "Wooden Pickaxe Head"
+
+[[string]]
+resource_id = "pickaxe_head_stone"
+value = "Stone Pickaxe Head"
+
+[[string]]
+resource_id = "pickaxe_head_iron"
+value = "Iron Pickaxe Head"
+
+[[string]]
+resource_id = "pickaxe_head_gold"
+value = "Golden Pickaxe Head"
+
+[[string]]
+resource_id = "hammer_head_wood"
+value = "Wooden Hammer Head"
+
+[[string]]
+resource_id = "hammer_head_stone"
+value = "Stone Hammer Head"
+
+[[string]]
+resource_id = "hammer_head_iron"
+value = "Iron Hammer Head"
+
+[[string]]
+resource_id = "hammer_head_gold"
+value = "Golden Hammer Head"
+
+[[string]]
+resource_id = "item_name_station"
+value = "Item Name Station"
+
+[[string]]
+resource_id = "item_name_station_item"
+value = "Item Name Station"

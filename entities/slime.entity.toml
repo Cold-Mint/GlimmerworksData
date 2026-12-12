@@ -5,11 +5,15 @@ move_speed = 60.0
 jump_speed = 220.0
 gravity = 1200.0
 max_fall_speed = 900.0
-body_size = { x = 14.0, y = 14.0 }
-sprite_size = { x = 14.0, y = 14.0 }
 sprite_z_order = 8
 sprite_color = "#6DBE45"
 
+[body_size]
+x = 14.0
+y = 14.0
+[sprite_size]
+x = 14.0
+y = 14.0
 [[parts]]
 id = "body"
 offset_x = 0.0

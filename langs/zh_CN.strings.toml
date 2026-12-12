@@ -229,3 +229,51 @@ value = "生物编辑台"
 [[string]]
 resource_id = "creature_capsule"
 value = "生物胶囊"
+
+[[string]]
+resource_id = "refactor_table"
+value = "重构台"
+
+[[string]]
+resource_id = "refactor_table_item"
+value = "重构台"
+
+[[string]]
+resource_id = "pickaxe_head_wood"
+value = "木镐头"
+
+[[string]]
+resource_id = "pickaxe_head_stone"
+value = "石镐头"
+
+[[string]]
+resource_id = "pickaxe_head_iron"
+value = "铁镐头"
+
+[[string]]
+resource_id = "pickaxe_head_gold"
+value = "金镐头"
+
+[[string]]
+resource_id = "hammer_head_wood"
+value = "木锤头"
+
+[[string]]
+resource_id = "hammer_head_stone"
+value = "石锤头"
+
+[[string]]
+resource_id = "hammer_head_iron"
+value = "铁锤头"
+
+[[string]]
+resource_id = "hammer_head_gold"
+value = "金锤头"
+
+[[string]]
+resource_id = "item_name_station"
+value = "物品命名台"
+
+[[string]]
+resource_id = "item_name_station_item"
+value = "物品命名台"

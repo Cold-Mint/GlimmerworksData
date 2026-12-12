@@ -1,0 +1,16 @@
+item_rarity = "Common"
+tags = ["station", "item_name_station"]
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "item_name_station_item"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "item_name_station"
+resource_type = "material"

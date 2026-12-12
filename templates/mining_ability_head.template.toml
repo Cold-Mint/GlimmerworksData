@@ -1,0 +1,30 @@
+item_rarity = "{rarity}"
+tags = ["tool", "mining", "head", "{tier}", "{headType}_head"]
+mineable_layers = {mineableLayers}
+mining_range = {miningRange}
+mining_efficiency = {miningEfficiency}
+cooldown_ticks = {cooldownTicks}
+can_use_alone = false
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "{@resourceName}"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "{materialId}"
+resource_type = "material"
+
+[[additional_material_layers]]
+[additional_material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[additional_material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "{materialId}"
+resource_type = "material"

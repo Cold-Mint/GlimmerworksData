@@ -1,0 +1,15 @@
+# A station that gives any item a player-defined name.
+# 用于给任意物品设置玩家自定义名称的站台。
+ui = "name_editor"
+recipe_group = ""
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "item_name_station"
+resource_type = "strings"
+
+[[zones]]
+id = "item"
+role = "storage"
+slots = 1
+columns = 1
