@@ -1,0 +1,59 @@
+[[slots]]
+id = "body"
+offset_x = 0.0
+offset_y = 2.0
+sprite_width = 12.0
+sprite_height = 16.0
+sprite_color = "#58B4FF"
+sprite_z_order = 10
+accepts = ["body"]
+
+[[slots]]
+id = "head"
+offset_x = 0.0
+offset_y = 10.0
+sprite_width = 8.0
+sprite_height = 8.0
+sprite_color = "#58B4FF"
+sprite_z_order = 11
+accepts = ["head", "hat"]
+
+[[slots]]
+id = "arm_left"
+offset_x = -4.5
+offset_y = 2.0
+sprite_width = 3.0
+sprite_height = 16.0
+sprite_color = "#58B4FF"
+sprite_z_order = 9
+accepts = ["arm"]
+
+[[slots]]
+id = "arm_right"
+offset_x = 4.5
+offset_y = 2.0
+sprite_width = 3.0
+sprite_height = 16.0
+sprite_color = "#58B4FF"
+sprite_z_order = 9
+accepts = ["arm"]
+
+[[slots]]
+id = "leg_left"
+offset_x = -3.0
+offset_y = -1.0
+sprite_width = 5.0
+sprite_height = 10.0
+sprite_color = "#58B4FF"
+sprite_z_order = 9
+accepts = ["leg"]
+
+[[slots]]
+id = "leg_right"
+offset_x = 3.0
+offset_y = -1.0
+sprite_width = 5.0
+sprite_height = 10.0
+sprite_color = "#58B4FF"
+sprite_z_order = 9
+accepts = ["leg"]

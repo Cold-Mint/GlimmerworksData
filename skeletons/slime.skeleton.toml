@@ -1,0 +1,9 @@
+[[slots]]
+id = "body"
+offset_x = 0.0
+offset_y = 0.0
+sprite_width = 14.0
+sprite_height = 14.0
+sprite_color = "#6DBE45"
+sprite_z_order = 8
+accepts = ["body"]

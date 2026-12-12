@@ -219,18 +219,6 @@ resource_id = "oak_wood"
 value = "橡木木板"
 
 [[string]]
-resource_id = "creature_editor"
-value = "生物编辑台"
-
-[[string]]
-resource_id = "creature_editor_item"
-value = "生物编辑台"
-
-[[string]]
-resource_id = "creature_capsule"
-value = "生物胶囊"
-
-[[string]]
 resource_id = "refactor_table"
 value = "重构台"
 

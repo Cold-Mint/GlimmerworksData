@@ -1,0 +1,41 @@
+default_clip = "idle"
+
+[[clips]]
+id = "idle"
+loop = true
+frame_time = 0.3
+
+[[clips.frames]]
+
+[[clips]]
+id = "walk"
+loop = true
+frame_time = 0.12
+
+[[clips.frames]]
+[[clips.frames.slots]]
+slot = "body"
+offset_y = 0.0
+scale_x = 1.1
+scale_y = 0.9
+
+[[clips.frames]]
+[[clips.frames.slots]]
+slot = "body"
+offset_y = 1.0
+scale_x = 1.0
+scale_y = 1.0
+
+[[clips.frames]]
+[[clips.frames.slots]]
+slot = "body"
+offset_y = 0.0
+scale_x = 0.9
+scale_y = 1.1
+
+[[clips.frames]]
+[[clips.frames.slots]]
+slot = "body"
+offset_y = 1.0
+scale_x = 1.0
+scale_y = 1.0
