@@ -2,6 +2,10 @@ tile_layer_type = 8
 collision_mask = 0
 hardness = 10.0
 
+# Leaves dim skylight without fully blocking it.
+# 树叶会削弱天光，但不会完全挡住。
+light_opacity = 8
+
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "oak_leaf"

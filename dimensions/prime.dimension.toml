@@ -51,3 +51,38 @@ resource_type = "biome"
 target_pack_id = "{@packId}"
 resource_id = "oak_tree"
 resource_type = "structure"
+
+# Day/night sky light. 0 is midnight, 0.5 is noon.
+# 昼夜天空光。0 为午夜，0.5 为中午。
+[lighting]
+day_length_seconds = 1200.0
+start_time = 0.25
+sky_light_enabled = true
+
+[[lighting.sky]]
+time = 0.0
+r = 40
+g = 55
+b = 110
+ambient = 0.05
+
+[[lighting.sky]]
+time = 0.25
+r = 255
+g = 200
+b = 150
+ambient = 0.04
+
+[[lighting.sky]]
+time = 0.5
+r = 255
+g = 255
+b = 255
+ambient = 0.03
+
+[[lighting.sky]]
+time = 0.75
+r = 255
+g = 170
+b = 110
+ambient = 0.04

@@ -8,6 +8,17 @@ max_fall_speed = 900.0
 sprite_z_order = 10
 sprite_color = "#58B4FF"
 
+# A small personal light so the player can see in caves without a torch.
+# 玩家自带微光，方便在没有火把的洞穴中视物。
+[light]
+range = 9.0
+intensity = 0.65
+
+[light.color]
+r = 190
+g = 210
+b = 255
+
 [body_size]
 x = 12.0
 y = 28.0

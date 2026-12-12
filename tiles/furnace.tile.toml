@@ -2,6 +2,10 @@ tile_layer_type = 8
 collision_mask = 15
 hardness = 140.0
 
+# Reusable light asset from the assets pack.
+# 引用资产包中的可复用光照资产。
+light_ref = { target_pack_id = "{@packId}", resource_id = "furnace", resource_type = "light" }
+
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "furnace"
