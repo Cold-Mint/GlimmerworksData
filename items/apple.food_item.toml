@@ -1,8 +1,8 @@
 item_rarity = "Common"
 tags = ["food", "fruit", "apple"]
 consumable = true
-hunger_restore = 20.0
-eat_cooldown_ticks = 20
+using_hunger_delta = 20.0
+cooldown_ticks = 20
 
 [display_name]
 target_pack_id = "{@packId}"
