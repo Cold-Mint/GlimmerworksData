@@ -43,6 +43,10 @@ resource_id = "hammer"
 value = "锤子"
 
 [[string]]
+resource_id = "hand"
+value = "手"
+
+[[string]]
 resource_id = "dirt_item"
 value = "泥土"
 
@@ -69,6 +73,14 @@ value = "工作台"
 [[string]]
 resource_id = "workbench_item"
 value = "工作台"
+
+[[string]]
+resource_id = "hardness_station"
+value = "硬度测量站"
+
+[[string]]
+resource_id = "hardness_station_item"
+value = "硬度测量站"
 
 [[string]]
 resource_id = "furnace"

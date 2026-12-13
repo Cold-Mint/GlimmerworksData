@@ -1,0 +1,15 @@
+recipe_group = "workbench"
+
+# Craft a furnace from stone at the workbench.
+# 在工作台用石头合成熔炉。
+[[inputs]]
+tag = "stone"
+count = 8
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "furnace_item"
+resource_type = "tile_item"

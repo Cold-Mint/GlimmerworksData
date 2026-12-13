@@ -56,7 +56,7 @@ resource_type = "structure"
 # 昼夜天空光。0 为午夜，0.5 为中午。
 [lighting]
 day_length_seconds = 1200.0
-start_time = 0.25
+start_time = 0.5
 sky_light_enabled = true
 
 [[lighting.sky]]
@@ -69,8 +69,8 @@ ambient = 0.05
 [[lighting.sky]]
 time = 0.25
 r = 255
-g = 200
-b = 150
+g = 235
+b = 220
 ambient = 0.04
 
 [[lighting.sky]]
@@ -83,6 +83,6 @@ ambient = 0.03
 [[lighting.sky]]
 time = 0.75
 r = 255
-g = 170
-b = 110
+g = 220
+b = 190
 ambient = 0.04

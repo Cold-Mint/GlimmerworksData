@@ -25,3 +25,13 @@ resource_type = "loot_table"
 target_pack_id = "{@packId}"
 resource_id = "item_name_station"
 resource_type = "station"
+
+[break_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_break"
+resource_type = "sound"
+
+[hit_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_hit"
+resource_type = "sound"

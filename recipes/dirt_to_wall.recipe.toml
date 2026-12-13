@@ -1,0 +1,15 @@
+recipe_group = "hand"
+
+# Convert dirt into a dirt wall while hand crafting.
+# 手工把泥土转换成泥土墙壁。
+[[inputs]]
+tag = "dirt"
+count = 1
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "dirt_wall_item"
+resource_type = "tile_item"

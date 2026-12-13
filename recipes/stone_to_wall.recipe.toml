@@ -1,0 +1,15 @@
+recipe_group = "hand"
+
+# Convert stone into a stone wall while hand crafting.
+# 手工把石头转换成石头墙壁。
+[[inputs]]
+tag = "stone_block"
+count = 1
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "stone_wall_item"
+resource_type = "tile_item"

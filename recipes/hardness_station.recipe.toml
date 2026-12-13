@@ -1,0 +1,19 @@
+recipe_group = "workbench"
+
+# Craft a hardness gauge station from stone and sticks at the workbench.
+# 在工作台用石头和木棍合成硬度测量站。
+[[inputs]]
+tag = "stone_block"
+count = 4
+
+[[inputs]]
+tag = "stick"
+count = 2
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "hardness_station_item"
+resource_type = "tile_item"

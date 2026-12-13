@@ -43,6 +43,10 @@ resource_id = "hammer"
 value = "Hammer"
 
 [[string]]
+resource_id = "hand"
+value = "Hand"
+
+[[string]]
 resource_id = "dirt_item"
 value = "Dirt"
 
@@ -69,6 +73,14 @@ value = "Workbench"
 [[string]]
 resource_id = "workbench_item"
 value = "Workbench"
+
+[[string]]
+resource_id = "hardness_station"
+value = "Hardness Gauge"
+
+[[string]]
+resource_id = "hardness_station_item"
+value = "Hardness Gauge"
 
 [[string]]
 resource_id = "furnace"

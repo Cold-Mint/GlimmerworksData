@@ -1,0 +1,16 @@
+recipe_group = "hand"
+
+# Hand-craft two wooden sticks from wood.
+# Note: wooden sticks also carry the "wood" tag, so they can satisfy this recipe too.
+# 用木材手工合成两根木棍。注意：木棍自身也带有 "wood" 标签，因此也能满足该配方。
+[[inputs]]
+tag = "wood"
+count = 1
+
+[[outputs]]
+count = 2
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "wooden_stick"
+resource_type = "material_item"

@@ -1,0 +1,15 @@
+# A station that measures the hardness of a tile item.
+# 用于测量瓦片物品硬度的站台。
+ui = "hardness_station"
+recipe_group = ""
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "hardness_station"
+resource_type = "strings"
+
+[[zones]]
+id = "item"
+role = "storage"
+slots = 1
+columns = 1

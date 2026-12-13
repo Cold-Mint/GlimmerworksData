@@ -1,5 +1,5 @@
 item_rarity = "Common"
-tags = ["soil", "wall", "terrain"]
+tags = ["soil", "wall", "terrain", "dirt_wall"]
 
 [display_name]
 target_pack_id = "{@packId}"
