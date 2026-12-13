@@ -277,3 +277,7 @@ value = "物品命名台"
 [[string]]
 resource_id = "item_name_station_item"
 value = "物品命名台"
+
+[[string]]
+resource_id = "apple"
+value = "苹果"

@@ -277,3 +277,7 @@ value = "Item Name Station"
 [[string]]
 resource_id = "item_name_station_item"
 value = "Item Name Station"
+
+[[string]]
+resource_id = "apple"
+value = "Apple"

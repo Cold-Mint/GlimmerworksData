@@ -1,6 +1,11 @@
 controller = "none"
 spawnable = true
 max_health = 60.0
+max_hunger = 100.0
+hunger_drain_per_second = 0.5
+starvation_damage_per_second = 1.0
+max_magic = 100.0
+magic_regen_per_second = 2.0
 move_speed = 60.0
 jump_speed = 220.0
 gravity = 1200.0

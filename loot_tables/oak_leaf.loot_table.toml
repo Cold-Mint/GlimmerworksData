@@ -12,3 +12,15 @@ weight = 1.0
 target_pack_id = "{@packId}"
 resource_id = "wooden_stick"
 resource_type = "material_item"
+
+# A rare apple among the leaves, so players have a natural food source.
+# 树叶中偶尔出现的苹果，为玩家提供天然食物来源。
+[[entries]]
+min_count = 1
+max_count = 1
+weight = 0.15
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "apple"
+resource_type = "food_item"

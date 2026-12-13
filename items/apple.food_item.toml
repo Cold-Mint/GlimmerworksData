@@ -1,0 +1,19 @@
+item_rarity = "Common"
+tags = ["food", "fruit", "apple"]
+consumable = true
+hunger_restore = 20.0
+eat_cooldown_ticks = 20
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "apple"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "apple"
+resource_type = "material"

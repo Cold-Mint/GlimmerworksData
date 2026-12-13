@@ -1,6 +1,7 @@
 tile_layer_type = 8
 collision_mask = 15
 hardness = 220.0
+mining_hunger_cost = 11.0
 
 [display_name]
 target_pack_id = "{@packId}"

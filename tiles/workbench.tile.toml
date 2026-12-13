@@ -1,6 +1,7 @@
 tile_layer_type = 8
 collision_mask = 15
 hardness = 100.0
+mining_hunger_cost = 5.0
 
 # Fits the visible workbench texture (14 x 11 pixels inside the 16 x 16 tile).
 

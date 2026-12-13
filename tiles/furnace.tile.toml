@@ -1,6 +1,7 @@
 tile_layer_type = 8
 collision_mask = 15
 hardness = 140.0
+mining_hunger_cost = 7.0
 
 # Reusable light asset from the assets pack.
 # 引用资产包中的可复用光照资产。
