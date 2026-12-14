@@ -18,8 +18,8 @@ sprite_color = "#58B4FF"
 # 快捷栏为空或手持物品未处理操作时的徒手回退。手可以挖掘地面层。
 [empty_use_item]
 target_pack_id = "{@packId}"
-resource_id = "hand"
-resource_type = "mining_ability_item"
+resource_id = "default_hand"
+resource_type = "item_preset"
 
 # A small personal light so the player can see in caves without a torch.
 # 玩家自带微光，方便在没有火把的洞穴中视物。

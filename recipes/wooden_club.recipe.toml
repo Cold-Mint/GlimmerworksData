@@ -1,0 +1,15 @@
+recipe_group = "hand"
+
+# Craft a simple wooden club.
+# 用木材制作一根木棒。
+[[inputs]]
+tag = "wood"
+count = 2
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "wooden_club"
+resource_type = "melee_ability_item"

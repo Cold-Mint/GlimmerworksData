@@ -43,3 +43,8 @@ resource_type = "sound"
 target_pack_id = "{@packId}"
 resource_id = "creature_death"
 resource_type = "sound"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "slime"
+resource_type = "loot_table"

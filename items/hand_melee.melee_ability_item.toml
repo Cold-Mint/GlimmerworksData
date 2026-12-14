@@ -1,0 +1,15 @@
+item_rarity = "Common"
+tags = ["melee", "hand"]
+damage = 5.0
+cooldown_ticks = 1
+can_use_alone = false
+max_durability = 0.0
+rotate_to_cursor = true
+
+[hitbox_size]
+x = 48.0
+y = 20.0
+
+[hitbox_offset]
+x = 24.0
+y = 0.0

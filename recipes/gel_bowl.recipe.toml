@@ -1,0 +1,19 @@
+recipe_group = "hand"
+
+# Combine slime gel with a bowl.
+# 把史莱姆凝胶和木碗合成为凝胶碗。
+[[inputs]]
+tag = "gel"
+count = 1
+
+[[inputs]]
+tag = "bowl"
+count = 1
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "gel_bowl"
+resource_type = "food_item"

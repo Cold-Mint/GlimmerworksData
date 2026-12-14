@@ -1,0 +1,9 @@
+item_rarity = "Common"
+tags = ["hand", "tool"]
+max_ability_slots = 2
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "hand"
+resource_type = "strings"

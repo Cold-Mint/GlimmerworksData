@@ -1,0 +1,24 @@
+item_rarity = "Common"
+tags = ["food", "gel", "bowl"]
+consumable = true
+using_hunger_delta = 20.0
+cooldown_ticks = 20
+
+[consume_result]
+target_pack_id = "{@packId}"
+resource_id = "bowl"
+resource_type = "material_item"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "gel_bowl"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "gel_bowl"
+resource_type = "material"

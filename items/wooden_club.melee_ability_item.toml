@@ -1,0 +1,35 @@
+item_rarity = "Common"
+tags = ["weapon", "melee", "tool", "club"]
+damage = 12.0
+cooldown_ticks = 10
+can_use_alone = true
+rotate_to_cursor = true
+max_durability = 100.0
+durability_per_use = 1.0
+
+[durability_exhausted_target]
+target_pack_id = "{@packId}"
+resource_id = "wooden_stick"
+resource_type = "material_item"
+
+[hitbox_size]
+x = 48.0
+y = 24.0
+
+[hitbox_offset]
+x = 24.0
+y = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "wooden_club"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "tool_handle"
+resource_type = "material"

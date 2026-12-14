@@ -281,3 +281,267 @@ value = "Item Name Station"
 [[string]]
 resource_id = "apple"
 value = "Apple"
+
+[[string]]
+resource_id = "gel"
+value = "Slime Gel"
+
+[[string]]
+resource_id = "bowl"
+value = "Wooden Bowl"
+
+[[string]]
+resource_id = "gel_bowl"
+value = "Gel Bowl"
+
+[[string]]
+resource_id = "wooden_club"
+value = "Wooden Club"
+
+[[string]]
+resource_id = "rotten_food"
+value = "Rotten Food"
+
+[[tag_string]]
+resource_id = "body_part"
+value = "Body Part"
+
+[[tag_string]]
+resource_id = "arm"
+value = "Arm"
+
+[[tag_string]]
+resource_id = "body"
+value = "Body"
+
+[[tag_string]]
+resource_id = "head"
+value = "Head"
+
+[[tag_string]]
+resource_id = "leg"
+value = "Leg"
+
+[[tag_string]]
+resource_id = "bowl"
+value = "Bowl"
+
+[[tag_string]]
+resource_id = "container"
+value = "Container"
+
+[[tag_string]]
+resource_id = "food"
+value = "Food"
+
+[[tag_string]]
+resource_id = "fruit"
+value = "Fruit"
+
+[[tag_string]]
+resource_id = "apple"
+value = "Apple"
+
+[[tag_string]]
+resource_id = "gel"
+value = "Gel"
+
+[[tag_string]]
+resource_id = "slime"
+value = "Slime"
+
+[[tag_string]]
+resource_id = "monster_drop"
+value = "Monster Drop"
+
+[[tag_string]]
+resource_id = "hand"
+value = "Hand"
+
+[[tag_string]]
+resource_id = "tool"
+value = "Tool"
+
+[[tag_string]]
+resource_id = "melee"
+value = "Melee"
+
+[[tag_string]]
+resource_id = "weapon"
+value = "Weapon"
+
+[[tag_string]]
+resource_id = "ranged"
+value = "Ranged"
+
+[[tag_string]]
+resource_id = "club"
+value = "Club"
+
+[[tag_string]]
+resource_id = "metal"
+value = "Metal"
+
+[[tag_string]]
+resource_id = "ingot"
+value = "Ingot"
+
+[[tag_string]]
+resource_id = "nugget"
+value = "Nugget"
+
+[[tag_string]]
+resource_id = "copper"
+value = "Copper"
+
+[[tag_string]]
+resource_id = "copper_ingot"
+value = "Copper Ingot"
+
+[[tag_string]]
+resource_id = "copper_nugget"
+value = "Copper Nugget"
+
+[[tag_string]]
+resource_id = "raw_copper"
+value = "Raw Copper"
+
+[[tag_string]]
+resource_id = "iron"
+value = "Iron"
+
+[[tag_string]]
+resource_id = "iron_ingot"
+value = "Iron Ingot"
+
+[[tag_string]]
+resource_id = "iron_nugget"
+value = "Iron Nugget"
+
+[[tag_string]]
+resource_id = "raw_iron"
+value = "Raw Iron"
+
+[[tag_string]]
+resource_id = "gold"
+value = "Gold"
+
+[[tag_string]]
+resource_id = "gold_ingot"
+value = "Gold Ingot"
+
+[[tag_string]]
+resource_id = "gold_nugget"
+value = "Gold Nugget"
+
+[[tag_string]]
+resource_id = "raw_gold"
+value = "Raw Gold"
+
+[[tag_string]]
+resource_id = "ore"
+value = "Ore"
+
+[[tag_string]]
+resource_id = "raw"
+value = "Raw"
+
+[[tag_string]]
+resource_id = "soil"
+value = "Soil"
+
+[[tag_string]]
+resource_id = "terrain"
+value = "Terrain"
+
+[[tag_string]]
+resource_id = "dirt"
+value = "Dirt"
+
+[[tag_string]]
+resource_id = "dirt_wall"
+value = "Dirt Wall"
+
+[[tag_string]]
+resource_id = "wall"
+value = "Wall"
+
+[[tag_string]]
+resource_id = "stone"
+value = "Stone"
+
+[[tag_string]]
+resource_id = "block"
+value = "Block"
+
+[[tag_string]]
+resource_id = "stone_block"
+value = "Stone Block"
+
+[[tag_string]]
+resource_id = "stone_wall"
+value = "Stone Wall"
+
+[[tag_string]]
+resource_id = "wood"
+value = "Wood"
+
+[[tag_string]]
+resource_id = "log"
+value = "Log"
+
+[[tag_string]]
+resource_id = "plank"
+value = "Plank"
+
+[[tag_string]]
+resource_id = "stick"
+value = "Stick"
+
+[[tag_string]]
+resource_id = "tool_part"
+value = "Tool Part"
+
+[[tag_string]]
+resource_id = "handle"
+value = "Handle"
+
+[[tag_string]]
+resource_id = "mining"
+value = "Mining"
+
+[[tag_string]]
+resource_id = "fuel"
+value = "Fuel"
+
+[[tag_string]]
+resource_id = "station"
+value = "Station"
+
+[[tag_string]]
+resource_id = "furnace"
+value = "Furnace"
+
+[[tag_string]]
+resource_id = "workbench"
+value = "Workbench"
+
+[[tag_string]]
+resource_id = "hardness_station"
+value = "Hardness Station"
+
+[[tag_string]]
+resource_id = "item_name_station"
+value = "Item Name Station"
+
+[[tag_string]]
+resource_id = "refactor_table"
+value = "Refactor Table"
+
+[[tag_string]]
+resource_id = "storage"
+value = "Storage"
+
+[[tag_string]]
+resource_id = "chest"
+value = "Chest"

@@ -1,0 +1,15 @@
+recipe_group = "hand"
+
+# Carve a wooden bowl from wood.
+# 用木材制作一个木碗。
+[[inputs]]
+tag = "wood"
+count = 1
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "bowl"
+resource_type = "material_item"

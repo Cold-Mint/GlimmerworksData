@@ -1,0 +1,19 @@
+# The player's bare-handed fallback. It is a composable item preset containing
+# the bare-hand mining ability and the bare-hand melee ability.
+# 玩家的徒手回退。它是一个可组合物品预设，包含徒手挖掘与徒手近战两个能力。
+count = 1
+
+[item]
+target_pack_id = "{@packId}"
+resource_id = "hand"
+resource_type = "composable_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "hand_mining"
+resource_type = "mining_ability_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "hand_melee"
+resource_type = "melee_ability_item"
