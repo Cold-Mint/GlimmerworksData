@@ -46,6 +46,7 @@ jump_when_blocked = true
 # 僵尸会在白天受到灼烧伤害，如果活到早晨会逐渐死亡。
 [time_damage]
 damage_per_second = 2.0
+damage_type = "Magical"
 start_time = 0.25
 end_time = 0.75
 

@@ -1,0 +1,19 @@
+item_rarity = "Common"
+tags = ["ability", "module", "sound"]
+can_use_alone = false
+max_durability = 0.0
+
+[sound]
+target_pack_id = "{@packId}"
+resource_id = "shoot"
+resource_type = "sound"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "use_sound"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "use_sound_description"
+resource_type = "strings"

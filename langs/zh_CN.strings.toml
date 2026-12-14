@@ -124,11 +124,11 @@ value = "骨制炸弹发射器"
 
 [[string]]
 resource_id = "heavy_trigger"
-value = "重型扳机模块"
+value = "重型抛射模块"
 
 [[string]]
 resource_id = "light_trigger"
-value = "轻型扳机模块"
+value = "轻型抛射模块"
 
 [[string]]
 resource_id = "pistol"
@@ -136,11 +136,15 @@ value = "手枪"
 
 [[string]]
 resource_id = "bullet_projectile"
-value = "子弹弹体模块"
+value = "子弹抛射体"
 
 [[string]]
 resource_id = "bomb_projectile"
-value = "炸弹弹体模块"
+value = "炸弹抛射体"
+
+[[string]]
+resource_id = "accelerator"
+value = "加速弹体模块"
 
 [[string]]
 resource_id = "kinetic_damage"
@@ -167,20 +171,28 @@ resource_id = "timed_explosion"
 value = "定时爆炸模块"
 
 [[string]]
+resource_id = "use_sound"
+value = "使用时音效"
+
+[[string]]
 resource_id = "light_trigger_description"
-value = "轻型扳机模块。决定武器的冷却与开火音效，需要搭配弹体模块使用。"
+value = "轻型抛射模块。决定可组合武器的冷却时间，默认发射子弹抛射体；可搭配伤害与弹体改装模块。"
 
 [[string]]
 resource_id = "heavy_trigger_description"
-value = "重型扳机模块。冷却较长，适合发射爆炸弹等重型弹体。"
+value = "重型抛射模块。冷却时间较长，默认发射炸弹抛射体，适合搭配爆炸载荷模块。"
 
 [[string]]
 resource_id = "bullet_projectile_description"
-value = "子弹弹体模块。提供高速、远射程的轻型弹丸。"
+value = "子弹抛射体。高速、远射程的轻型抛射体。"
 
 [[string]]
 resource_id = "bomb_projectile_description"
-value = "炸弹弹体模块。弹丸速度较慢，飞行时会发出暖色光照。"
+value = "炸弹抛射体。速度较慢，飞行时会发出暖色光照。"
+
+[[string]]
+resource_id = "accelerator_description"
+value = "加速弹体模块。安装在可组合武器内，使发射的抛射体速度提高 50%。"
 
 [[string]]
 resource_id = "kinetic_damage_description"
@@ -207,12 +219,16 @@ resource_id = "timed_explosion_description"
 value = "定时爆炸模块。弹丸发射后经过倒计时自动爆炸，需要搭配爆炸载荷模块。与黏性模块组合时会在黏住后等待倒计时结束再爆炸。"
 
 [[string]]
+resource_id = "use_sound_description"
+value = "使用时音效模块。安装在可组合武器内，武器成功使用时播放指定音效。"
+
+[[string]]
 resource_id = "pistol_description"
-value = "手枪主体。可以安装远程触发器、弹体与载荷模块。"
+value = "手枪主体。可以安装抛射能力、弹体改装与载荷模块。"
 
 [[string]]
 resource_id = "skeleton_bomb_launcher_description"
-value = "骨制炸弹发射器主体。可以安装重型扳机、炸弹弹体与爆炸载荷模块。"
+value = "骨制炸弹发射器主体。可以安装重型抛射能力、弹体改装与爆炸载荷模块。"
 
 [[string]]
 resource_id = "head_part"

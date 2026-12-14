@@ -1,11 +1,7 @@
 item_rarity = "Rare"
 tags = ["ability", "module", "trigger", "ranged", "light"]
-# Trigger modules only decide when to fire. Projectile stats come from passive modules.
-# 触发器模块只决定何时开火，弹丸属性来自被动模块。
-damage = 0.0
-friendly_fire = false
-projectile_speed = 0.0
-range = 0.0
+# The trigger selects the base projectile resource; passive modules modify it.
+# 触发器选择基础抛射体资源，被动模块在其基础上进行修改。
 cooldown_ticks = 6
 can_use_alone = false
 max_durability = 0.0
@@ -15,10 +11,10 @@ target_pack_id = "{@packId}"
 resource_id = "light_trigger"
 resource_type = "strings"
 
-[shoot_sound]
+[projectile]
 target_pack_id = "{@packId}"
-resource_id = "shoot"
-resource_type = "sound"
+resource_id = "bullet_projectile"
+resource_type = "projectile"
 
 [description]
 target_pack_id = "{@packId}"

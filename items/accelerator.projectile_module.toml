@@ -1,0 +1,17 @@
+item_rarity = "Rare"
+tags = ["ability", "module", "projectile"]
+# Multiplies the fired projectile's speed.
+# 提高发射出的抛射体速度倍率。
+projectile_speed_multiplier = 1.5
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "accelerator"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "accelerator_description"
+resource_type = "strings"

@@ -1,0 +1,22 @@
+friendly_fire = false
+projectile_speed = 360.0
+range = 14.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile_description"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile"
+resource_type = "material"

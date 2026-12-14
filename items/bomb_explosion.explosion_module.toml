@@ -2,6 +2,7 @@ item_rarity = "Epic"
 tags = ["ability", "module", "explosion", "explosive"]
 explosion_radius_tiles = 3.5
 explosion_damage = 25.0
+damage_type = "Physical"
 explosion_tile_damage = 120.0
 can_use_alone = false
 max_durability = 0.0

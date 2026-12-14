@@ -1,6 +1,7 @@
 item_rarity = "Rare"
 tags = ["ability", "module", "damage", "kinetic"]
 damage = 25.0
+damage_type = "Physical"
 can_use_alone = false
 max_durability = 0.0
 

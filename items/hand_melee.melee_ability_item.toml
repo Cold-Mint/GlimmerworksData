@@ -1,6 +1,7 @@
 item_rarity = "Common"
 tags = ["melee", "hand"]
 damage = 5.0
+damage_type = "Physical"
 friendly_fire = false
 cooldown_ticks = 1
 can_use_alone = false

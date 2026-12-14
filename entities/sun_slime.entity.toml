@@ -45,6 +45,7 @@ jump_when_blocked = true
 # 阳光史莱姆无法在夜晚存活。
 [time_damage]
 damage_per_second = 3.0
+damage_type = "Magical"
 start_time = 0.75
 end_time = 0.25
 

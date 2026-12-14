@@ -10,12 +10,12 @@ resource_type = "composable_item"
 [[abilities]]
 target_pack_id = "{@packId}"
 resource_id = "light_trigger"
-resource_type = "ranged_ability_item"
+resource_type = "projectile_ability_item"
 
 [[abilities]]
 target_pack_id = "{@packId}"
-resource_id = "bullet_projectile"
-resource_type = "projectile_module"
+resource_id = "use_sound"
+resource_type = "use_sound_module"
 
 [[abilities]]
 target_pack_id = "{@packId}"
