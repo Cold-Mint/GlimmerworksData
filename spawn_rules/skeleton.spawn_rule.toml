@@ -5,7 +5,13 @@ spawn_interval_ticks = 600
 group_min = 1
 group_max = 1
 min_light = 0
-max_light = 4
+# Night sky light is around level 6-8, so the surface still qualifies at night.
+# 夜晚天空光大约为 6-8 级，因此地表在夜间也能满足条件。
+max_light = 8
+# Skeletons appear only at night.
+# 骷髅只在夜晚出现。
+min_time = 0.78
+max_time = 0.22
 min_player_distance_tiles = 12.0
 max_player_distance_tiles = 26.0
 vertical_range_tiles = 12

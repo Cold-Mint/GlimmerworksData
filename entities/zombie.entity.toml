@@ -42,6 +42,13 @@ movement = "walk"
 hop_interval_ticks = 25
 jump_when_blocked = true
 
+# Zombies burn in daylight and eventually die if they survive until morning.
+# 僵尸会在白天受到灼烧伤害，如果活到早晨会逐渐死亡。
+[time_damage]
+damage_per_second = 2.0
+start_time = 0.25
+end_time = 0.75
+
 # Any item resource can be used here: guns, melee weapons, magic items, tools, etc.
 # 这里可以填入任意物品资源：枪械、近战武器、魔法物品、工具等。
 [held_item]

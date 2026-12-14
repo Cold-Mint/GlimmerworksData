@@ -1,0 +1,85 @@
+controller = "none"
+spawnable = true
+max_health = 40.0
+max_hunger = 0.0
+hunger_drain_per_second = 0.0
+starvation_damage_per_second = 0.0
+max_magic = 0.0
+magic_regen_per_second = 0.0
+move_speed = 80.0
+jump_speed = 240.0
+gravity = 1200.0
+max_fall_speed = 900.0
+sprite_z_order = 8
+sprite_color = "#F2C14E"
+
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "monsters"
+resource_type = "faction"
+
+# A daytime surface slime that carries a warm golden glow.
+# 白天在地表活动的史莱姆，带有温暖的金色微光。
+[light]
+range = 4.0
+intensity = 0.45
+
+[light.color]
+r = 255
+g = 210
+b = 120
+
+[ai]
+enabled = true
+target_range_tiles = 10.0
+can_chase_through_walls = false
+attack_range_tiles = 1.0
+contact_attack_range_tiles = 1.0
+attack_damage = 5.0
+attack_cooldown_ticks = 25
+movement = "hop"
+hop_interval_ticks = 15
+jump_when_blocked = true
+
+# Sun slimes cannot survive the night.
+# 阳光史莱姆无法在夜晚存活。
+[time_damage]
+damage_per_second = 3.0
+start_time = 0.75
+end_time = 0.25
+
+[body_size]
+x = 14.0
+y = 14.0
+[sprite_size]
+x = 14.0
+y = 14.0
+[skeleton]
+target_pack_id = "{@packId}"
+resource_id = "sun_slime"
+resource_type = "skeleton"
+
+[skeletal_animation]
+target_pack_id = "{@packId}"
+resource_id = "slime"
+resource_type = "skeletal_animation"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "sun_slime"
+resource_type = "strings"
+
+[hurt_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "sound"
+
+[death_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "sound"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "sun_slime"
+resource_type = "loot_table"

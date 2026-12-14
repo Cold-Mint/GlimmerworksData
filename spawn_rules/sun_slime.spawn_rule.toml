@@ -1,0 +1,25 @@
+# Sun slimes appear on bright daytime surfaces and retreat at night.
+# 阳光史莱姆只在明亮的白天地表出现，夜晚不会生成。
+max_alive = 3
+spawn_interval_ticks = 350
+group_min = 1
+group_max = 2
+min_light = 8
+max_light = 15
+# 0.25 is sunrise and 0.75 is sunset.
+# 0.25 为日出，0.75 为日落。
+min_time = 0.25
+max_time = 0.75
+min_player_distance_tiles = 8.0
+max_player_distance_tiles = 18.0
+vertical_range_tiles = 6
+
+[entity]
+target_pack_id = "{@packId}"
+resource_id = "sun_slime"
+resource_type = "entity"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "plains"
+resource_type = "biome"

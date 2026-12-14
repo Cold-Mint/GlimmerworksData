@@ -101,3 +101,65 @@ r = 255
 g = 220
 b = 190
 ambient = 0.04
+
+# Visible sky gradient. Top fills the upper screen and bottom fills the horizon.
+# 可见天空渐变。top 填充屏幕上方，bottom 填充地平线附近。
+[[lighting.sky_gradient]]
+time = 0.0
+top_r = 4
+top_g = 8
+top_b = 24
+bottom_r = 12
+bottom_g = 24
+bottom_b = 52
+night_factor = 1.0
+
+[[lighting.sky_gradient]]
+time = 0.22
+top_r = 12
+top_g = 22
+top_b = 50
+bottom_r = 46
+bottom_g = 52
+bottom_b = 82
+night_factor = 0.85
+
+[[lighting.sky_gradient]]
+time = 0.28
+top_r = 35
+top_g = 68
+top_b = 120
+bottom_r = 232
+bottom_g = 126
+bottom_b = 73
+night_factor = 0.25
+
+[[lighting.sky_gradient]]
+time = 0.5
+top_r = 55
+top_g = 130
+top_b = 200
+bottom_r = 148
+bottom_g = 199
+bottom_b = 226
+night_factor = 0.0
+
+[[lighting.sky_gradient]]
+time = 0.72
+top_r = 44
+top_g = 64
+top_b = 120
+bottom_r = 232
+bottom_g = 130
+bottom_b = 72
+night_factor = 0.25
+
+[[lighting.sky_gradient]]
+time = 0.78
+top_r = 14
+top_g = 22
+top_b = 50
+bottom_r = 60
+bottom_g = 40
+bottom_b = 66
+night_factor = 0.85

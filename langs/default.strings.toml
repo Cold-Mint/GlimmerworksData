@@ -107,6 +107,10 @@ resource_id = "ram_beast"
 value = "Ram Beast"
 
 [[string]]
+resource_id = "sun_slime"
+value = "Sun Slime"
+
+[[string]]
 resource_id = "zombie"
 value = "Zombie"
 
