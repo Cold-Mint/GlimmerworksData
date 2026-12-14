@@ -1,5 +1,5 @@
 item_rarity = "Common"
-tags = ["food", "gel", "bowl"]
+tags = ["food", "gel"]
 consumable = true
 using_hunger_delta = 20.0
 cooldown_ticks = 20

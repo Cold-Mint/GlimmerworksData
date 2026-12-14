@@ -26,11 +26,13 @@ target_pack_id = "{@packId}"
 resource_id = "default_hand"
 resource_type = "item_preset"
 
-# A small personal light so the player can see in caves without a torch.
+# A personal light so the player can see in caves without a torch.
 # 玩家自带微光，方便在没有火把的洞穴中视物。
+# Engine maximum light range is 15 tiles; intensity is clamped to [0, 1].
+# 引擎最大光照半径为 15 格；亮度倍率范围为 [0, 1]。
 [light]
-range = 12.0
-intensity = 0.8
+range = 15.0
+intensity = 1.0
 
 [light.color]
 r = 255

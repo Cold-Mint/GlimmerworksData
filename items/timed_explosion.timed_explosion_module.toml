@@ -1,0 +1,17 @@
+item_rarity = "Uncommon"
+tags = ["ability", "module", "fuse", "explosive"]
+# 25 ticks = 1 second. The countdown starts when the projectile is fired.
+# 25 Tick = 1 秒。弹丸发射后立刻开始倒计时。
+fuse_delay_ticks = 25
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "timed_explosion"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "timed_explosion_description"
+resource_type = "strings"

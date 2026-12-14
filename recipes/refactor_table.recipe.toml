@@ -1,0 +1,15 @@
+recipe_group = "workbench"
+
+# Combine two workbenches into an assembly/refactor table.
+# 用两个工作台合成装配台（重构台）。
+[[inputs]]
+tag = "workbench"
+count = 2
+
+[[outputs]]
+count = 1
+
+[outputs.item]
+target_pack_id = "{@packId}"
+resource_id = "refactor_table_item"
+resource_type = "tile_item"

@@ -1,0 +1,18 @@
+item_rarity = "Common"
+tags = ["ability", "module", "projectile", "bullet"]
+projectile_speed = 850.0
+range = 18.0
+projectile_size = 5.0
+projectile_color = "#FFE066"
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "bullet_projectile"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "bullet_projectile_description"
+resource_type = "strings"

@@ -123,8 +123,96 @@ resource_id = "skeleton_bomb_launcher"
 value = "骨制炸弹发射器"
 
 [[string]]
+resource_id = "heavy_trigger"
+value = "重型扳机模块"
+
+[[string]]
+resource_id = "light_trigger"
+value = "轻型扳机模块"
+
+[[string]]
 resource_id = "pistol"
 value = "手枪"
+
+[[string]]
+resource_id = "bullet_projectile"
+value = "子弹弹体模块"
+
+[[string]]
+resource_id = "bomb_projectile"
+value = "炸弹弹体模块"
+
+[[string]]
+resource_id = "kinetic_damage"
+value = "动能伤害模块"
+
+[[string]]
+resource_id = "bomb_explosion"
+value = "爆炸载荷模块"
+
+[[string]]
+resource_id = "spread_angle"
+value = "散射角度模块"
+
+[[string]]
+resource_id = "projectile_count"
+value = "散射数量模块"
+
+[[string]]
+resource_id = "sticky"
+value = "黏性模块"
+
+[[string]]
+resource_id = "timed_explosion"
+value = "定时爆炸模块"
+
+[[string]]
+resource_id = "light_trigger_description"
+value = "轻型扳机模块。决定武器的冷却与开火音效，需要搭配弹体模块使用。"
+
+[[string]]
+resource_id = "heavy_trigger_description"
+value = "重型扳机模块。冷却较长，适合发射爆炸弹等重型弹体。"
+
+[[string]]
+resource_id = "bullet_projectile_description"
+value = "子弹弹体模块。提供高速、远射程的轻型弹丸。"
+
+[[string]]
+resource_id = "bomb_projectile_description"
+value = "炸弹弹体模块。弹丸速度较慢，飞行时会发出暖色光照。"
+
+[[string]]
+resource_id = "kinetic_damage_description"
+value = "动能伤害模块。提高弹丸命中时造成的直接伤害，多个模块可以叠加。"
+
+[[string]]
+resource_id = "bomb_explosion_description"
+value = "爆炸载荷模块。弹丸命中或到达射程终点时爆炸，伤害生物并破坏瓦片。"
+
+[[string]]
+resource_id = "spread_angle_description"
+value = "散射角度模块。让一次射击的多发弹丸在指定角度范围内均匀散开。"
+
+[[string]]
+resource_id = "projectile_count_description"
+value = "散射数量模块。让一次射击发射多发弹丸，需要搭配散射角度模块使用效果更好。"
+
+[[string]]
+resource_id = "sticky_description"
+value = "黏性模块。让弹丸命中瓦片或到达射程终点后停在原地，而不是立刻消失。与定时爆炸模块组合可制作定时黏性炸弹。"
+
+[[string]]
+resource_id = "timed_explosion_description"
+value = "定时爆炸模块。弹丸发射后经过倒计时自动爆炸，需要搭配爆炸载荷模块。与黏性模块组合时会在黏住后等待倒计时结束再爆炸。"
+
+[[string]]
+resource_id = "pistol_description"
+value = "手枪主体。可以安装远程触发器、弹体与载荷模块。"
+
+[[string]]
+resource_id = "skeleton_bomb_launcher_description"
+value = "骨制炸弹发射器主体。可以安装重型扳机、炸弹弹体与爆炸载荷模块。"
 
 [[string]]
 resource_id = "head_part"
@@ -275,6 +363,10 @@ resource_id = "pickaxe_head_stone"
 value = "石镐头"
 
 [[string]]
+resource_id = "stone_pickaxe"
+value = "石镐"
+
+[[string]]
 resource_id = "pickaxe_head_iron"
 value = "铁镐头"
 
@@ -355,12 +447,8 @@ resource_id = "leg"
 value = "腿"
 
 [[tag_string]]
-resource_id = "bowl"
-value = "碗"
-
-[[tag_string]]
-resource_id = "container"
-value = "容器"
+resource_id = "empty_bowl"
+value = "空碗"
 
 [[tag_string]]
 resource_id = "food"

@@ -1,0 +1,16 @@
+item_rarity = "Uncommon"
+tags = ["ability", "module", "sticky"]
+# Sticky projectiles stop in place when they hit a tile or reach the end of their range.
+# 黏性弹丸命中瓦片或到达射程终点后会停在原地。
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "sticky"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "sticky_description"
+resource_type = "strings"

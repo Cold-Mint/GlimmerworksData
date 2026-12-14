@@ -54,7 +54,7 @@ end_time = 0.75
 [held_item]
 target_pack_id = "{@packId}"
 resource_id = "pistol"
-resource_type = "ranged_ability_item"
+resource_type = "item_preset"
 
 [body_size]
 x = 12.0

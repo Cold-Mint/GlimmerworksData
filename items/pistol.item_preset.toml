@@ -1,0 +1,23 @@
+# A complete pistol: the composable pistol body with its shooting module installed.
+# 完整的手枪：手枪主体加装射击模块。
+count = 1
+
+[item]
+target_pack_id = "{@packId}"
+resource_id = "pistol"
+resource_type = "composable_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "light_trigger"
+resource_type = "ranged_ability_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "bullet_projectile"
+resource_type = "projectile_module"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "kinetic_damage"
+resource_type = "damage_module"

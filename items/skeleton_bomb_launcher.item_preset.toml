@@ -1,0 +1,23 @@
+# A complete skeleton bomb launcher: the composable launcher body with its bomb module installed.
+# 完整的骨制炸弹发射器：发射器主体加装炸弹发射模块。
+count = 1
+
+[item]
+target_pack_id = "{@packId}"
+resource_id = "skeleton_bomb_launcher"
+resource_type = "composable_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "heavy_trigger"
+resource_type = "ranged_ability_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile"
+resource_type = "projectile_module"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "bomb_explosion"
+resource_type = "explosion_module"

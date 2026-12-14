@@ -1,0 +1,15 @@
+item_rarity = "Common"
+tags = ["ability", "module", "spread"]
+spread_angle_degrees = 30.0
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "spread_angle"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "spread_angle_description"
+resource_type = "strings"

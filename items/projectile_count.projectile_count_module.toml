@@ -1,0 +1,15 @@
+item_rarity = "Common"
+tags = ["ability", "module", "spread"]
+projectile_count = 3
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "projectile_count"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "projectile_count_description"
+resource_type = "strings"

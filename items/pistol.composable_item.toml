@@ -1,15 +1,7 @@
 item_rarity = "Rare"
 tags = ["weapon", "ranged", "tool"]
-damage = 25.0
-# Allied creatures are ignored by this weapon's projectiles.
-# 该武器的弹丸会忽略友方生物。
-friendly_fire = false
-projectile_speed = 850.0
-range = 18.0
-cooldown_ticks = 6
-projectile_size = 5.0
-projectile_color = "#FFE066"
-can_use_alone = true
+max_ability_slots = 8
+max_durability = 100.0
 
 [display_name]
 target_pack_id = "{@packId}"
@@ -25,7 +17,7 @@ target_pack_id = "{@packId}"
 resource_id = "tool_handle"
 resource_type = "material"
 
-[shoot_sound]
+[description]
 target_pack_id = "{@packId}"
-resource_id = "shoot"
-resource_type = "sound"
+resource_id = "pistol_description"
+resource_type = "strings"

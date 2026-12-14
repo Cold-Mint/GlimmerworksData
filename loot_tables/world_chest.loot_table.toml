@@ -83,4 +83,4 @@ weight = 0.05
 [entries.item]
 target_pack_id = "{@packId}"
 resource_id = "pistol"
-resource_type = "ranged_ability_item"
+resource_type = "item_preset"

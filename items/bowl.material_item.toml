@@ -1,5 +1,5 @@
 item_rarity = "Common"
-tags = ["bowl", "container"]
+tags = ["empty_bowl"]
 
 [display_name]
 target_pack_id = "{@packId}"

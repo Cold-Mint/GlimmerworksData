@@ -1,0 +1,13 @@
+# A pre-assembled stone pickaxe for new players.
+# 新玩家初始携带的石镐。
+count = 1
+
+[item]
+target_pack_id = "{@packId}"
+resource_id = "stone_pickaxe"
+resource_type = "composable_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "pickaxe_head_stone"
+resource_type = "mining_ability_item"

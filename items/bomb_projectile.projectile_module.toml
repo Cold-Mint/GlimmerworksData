@@ -1,0 +1,27 @@
+item_rarity = "Epic"
+tags = ["ability", "module", "projectile", "bomb", "glowing"]
+projectile_speed = 360.0
+range = 14.0
+projectile_size = 7.0
+projectile_color = "#FF9A3D"
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile"
+resource_type = "strings"
+
+[projectile_light]
+range = 8.0
+intensity = 0.9
+
+[projectile_light.color]
+r = 255
+g = 170
+b = 80
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile_description"
+resource_type = "strings"

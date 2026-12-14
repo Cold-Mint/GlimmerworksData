@@ -1,0 +1,18 @@
+item_rarity = "Common"
+tags = ["tool", "pickaxe"]
+max_ability_slots = 2
+max_durability = 100.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "stone_pickaxe"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "tool_handle"
+resource_type = "material"

@@ -123,8 +123,96 @@ resource_id = "skeleton_bomb_launcher"
 value = "Bone Bomb Launcher"
 
 [[string]]
+resource_id = "heavy_trigger"
+value = "Heavy Trigger Module"
+
+[[string]]
+resource_id = "light_trigger"
+value = "Light Trigger Module"
+
+[[string]]
 resource_id = "pistol"
 value = "Pistol"
+
+[[string]]
+resource_id = "bullet_projectile"
+value = "Bullet Projectile Module"
+
+[[string]]
+resource_id = "bomb_projectile"
+value = "Bomb Projectile Module"
+
+[[string]]
+resource_id = "kinetic_damage"
+value = "Kinetic Damage Module"
+
+[[string]]
+resource_id = "bomb_explosion"
+value = "Explosion Payload Module"
+
+[[string]]
+resource_id = "spread_angle"
+value = "Spread Angle Module"
+
+[[string]]
+resource_id = "projectile_count"
+value = "Projectile Count Module"
+
+[[string]]
+resource_id = "sticky"
+value = "Sticky Module"
+
+[[string]]
+resource_id = "timed_explosion"
+value = "Timed Explosion Module"
+
+[[string]]
+resource_id = "light_trigger_description"
+value = "Light trigger module. Sets the weapon's cooldown and firing sound; pair it with a projectile module."
+
+[[string]]
+resource_id = "heavy_trigger_description"
+value = "Heavy trigger module. Longer cooldown, suitable for heavy projectiles such as explosive bombs."
+
+[[string]]
+resource_id = "bullet_projectile_description"
+value = "Bullet projectile module. A fast, long-range light projectile."
+
+[[string]]
+resource_id = "bomb_projectile_description"
+value = "Bomb projectile module. A slower projectile that emits a warm glow while flying."
+
+[[string]]
+resource_id = "kinetic_damage_description"
+value = "Kinetic damage module. Adds direct impact damage; multiple modules stack."
+
+[[string]]
+resource_id = "bomb_explosion_description"
+value = "Explosion payload module. Detonates on impact or at the end of its range, damaging creatures and tiles."
+
+[[string]]
+resource_id = "spread_angle_description"
+value = "Spread angle module. Spreads multiple projectiles evenly over an angle around the aim direction."
+
+[[string]]
+resource_id = "projectile_count_description"
+value = "Projectile count module. Fires multiple projectiles per shot; combines best with a spread angle module."
+
+[[string]]
+resource_id = "sticky_description"
+value = "Sticky module. Makes a projectile stop in place when it hits a tile or reaches the end of its range instead of disappearing. Combine with a timed explosion module for a sticky timed bomb."
+
+[[string]]
+resource_id = "timed_explosion_description"
+value = "Timed explosion module. Detonates an explosive projectile after a countdown from launch; requires an explosion payload module. Combined with a sticky module, it sticks first and explodes when the countdown ends."
+
+[[string]]
+resource_id = "pistol_description"
+value = "Pistol body. Accepts ranged trigger, projectile and payload modules."
+
+[[string]]
+resource_id = "skeleton_bomb_launcher_description"
+value = "Bone bomb launcher body. Accepts a heavy trigger, bomb projectile and explosion payload."
 
 [[string]]
 resource_id = "head_part"
@@ -275,6 +363,10 @@ resource_id = "pickaxe_head_stone"
 value = "Stone Pickaxe Head"
 
 [[string]]
+resource_id = "stone_pickaxe"
+value = "Stone Pickaxe"
+
+[[string]]
 resource_id = "pickaxe_head_iron"
 value = "Iron Pickaxe Head"
 
@@ -355,12 +447,8 @@ resource_id = "leg"
 value = "Leg"
 
 [[tag_string]]
-resource_id = "bowl"
-value = "Bowl"
-
-[[tag_string]]
-resource_id = "container"
-value = "Container"
+resource_id = "empty_bowl"
+value = "Empty Bowl"
 
 [[tag_string]]
 resource_id = "food"

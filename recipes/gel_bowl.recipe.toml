@@ -7,7 +7,7 @@ tag = "gel"
 count = 1
 
 [[inputs]]
-tag = "bowl"
+tag = "empty_bowl"
 count = 1
 
 [[outputs]]
