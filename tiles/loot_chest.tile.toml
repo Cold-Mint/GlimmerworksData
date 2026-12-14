@@ -1,0 +1,45 @@
+# A world-generated chest that rolls loot the first time it is opened.
+# 世界生成的宝箱，第一次打开时抽取战利品。
+tile_layer_type = 8
+collision_mask = 15
+hardness = 80.0
+mining_hunger_cost = 4.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "loot_chest"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "chest"
+resource_type = "material"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "chest"
+resource_type = "loot_table"
+
+[container_loot]
+target_pack_id = "{@packId}"
+resource_id = "world_chest"
+resource_type = "loot_table"
+
+[station]
+target_pack_id = "{@packId}"
+resource_id = "chest"
+resource_type = "station"
+
+[break_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_break"
+resource_type = "sound"
+
+[hit_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_hit"
+resource_type = "sound"

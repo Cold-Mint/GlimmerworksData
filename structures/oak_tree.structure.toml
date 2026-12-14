@@ -9,6 +9,7 @@ leaf_clusters = 2
 leaf_vertical_spacing = 2
 trunk_layer = 8
 leaves_layer = 8
+fruit_leaves_chance = 0.1
 
 [trunk_tile]
 target_pack_id = "{@packId}"
@@ -18,6 +19,11 @@ resource_type = "tile"
 [leaves_tile]
 target_pack_id = "{@packId}"
 resource_id = "oak_leaf"
+resource_type = "tile"
+
+[fruit_leaves_tile]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf_apple"
 resource_type = "tile"
 
 [[conditions]]

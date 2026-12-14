@@ -1,0 +1,26 @@
+# Ram beasts are uncommon dark-dwelling chargers that can break through walls.
+# 冲撞兽是较稀有的黑暗穴居冲撞型生物，能够撞穿墙体。
+max_alive = 2
+spawn_interval_ticks = 700
+group_min = 1
+group_max = 1
+min_light = 0
+max_light = 5
+min_player_distance_tiles = 10.0
+max_player_distance_tiles = 24.0
+vertical_range_tiles = 10
+
+[entity]
+target_pack_id = "{@packId}"
+resource_id = "ram_beast"
+resource_type = "entity"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "plains"
+resource_type = "biome"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "cave"
+resource_type = "biome"

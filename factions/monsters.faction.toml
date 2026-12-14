@@ -1,0 +1,17 @@
+# Monsters are hostile to the player and friendly with undead.
+# 怪物敌视玩家，并与亡灵友好。
+[[relations]]
+stance = "hostile"
+
+[relations.faction]
+target_pack_id = "{@packId}"
+resource_id = "player"
+resource_type = "faction"
+
+[[relations]]
+stance = "friendly"
+
+[relations.faction]
+target_pack_id = "{@packId}"
+resource_id = "undead"
+resource_type = "faction"

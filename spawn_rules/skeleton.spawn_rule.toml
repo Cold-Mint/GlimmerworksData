@@ -1,0 +1,26 @@
+# Skeletons are rare dark-dwelling undead that use glowing explosive projectiles.
+# 骷髅是稀有的黑暗亡灵，会使用发光的爆炸弹。
+max_alive = 2
+spawn_interval_ticks = 600
+group_min = 1
+group_max = 1
+min_light = 0
+max_light = 4
+min_player_distance_tiles = 12.0
+max_player_distance_tiles = 26.0
+vertical_range_tiles = 12
+
+[entity]
+target_pack_id = "{@packId}"
+resource_id = "skeleton"
+resource_type = "entity"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "plains"
+resource_type = "biome"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "cave"
+resource_type = "biome"

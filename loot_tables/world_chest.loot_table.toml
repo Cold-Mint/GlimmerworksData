@@ -1,0 +1,86 @@
+# Loot rolled when a world-generated chest is first opened.
+# 世界生成的宝箱第一次打开时抽取的战利品。
+rolls_min = 2
+rolls_max = 4
+
+[[entries]]
+min_count = 1
+max_count = 3
+weight = 2.0
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "apple"
+resource_type = "food_item"
+
+[[entries]]
+min_count = 1
+max_count = 2
+weight = 2.0
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "copper_ingot"
+resource_type = "material_item"
+
+[[entries]]
+min_count = 1
+max_count = 2
+weight = 1.5
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "iron_ingot"
+resource_type = "material_item"
+
+[[entries]]
+min_count = 1
+max_count = 3
+weight = 1.0
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "gold_nugget"
+resource_type = "material_item"
+
+[[entries]]
+min_count = 1
+max_count = 3
+weight = 1.5
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "gel"
+resource_type = "material_item"
+
+[[entries]]
+min_count = 2
+max_count = 5
+weight = 2.0
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "wooden_stick"
+resource_type = "material_item"
+
+[[entries]]
+min_count = 1
+max_count = 1
+weight = 1.0
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "bowl"
+resource_type = "material_item"
+
+# Rare treasure.
+# 稀有宝物。
+[[entries]]
+min_count = 1
+max_count = 1
+weight = 0.05
+
+[entries.item]
+target_pack_id = "{@packId}"
+resource_id = "pistol"
+resource_type = "ranged_ability_item"

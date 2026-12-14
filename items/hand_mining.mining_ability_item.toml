@@ -4,7 +4,7 @@
 item_rarity = "Common"
 tags = ["tool", "mining", "hand"]
 mineable_layers = 8
-mining_range = 4.0
+mining_range = 8.0
 mining_efficiency = 0.5
 cooldown_ticks = 5
 can_use_alone = true

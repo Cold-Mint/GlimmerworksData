@@ -1,0 +1,27 @@
+# A surface quarry with exposed copper ore on its floor and lower walls.
+# 一个地表采石场，底部与下半部矿壁裸露铜矿。
+type = "open_pit_mine"
+priority = 20
+pit_radius = 5
+pit_depth = 7
+pit_ore_start_depth = 2
+
+[pit_ore_tile]
+target_pack_id = "{@packId}"
+resource_id = "copper_ore"
+resource_type = "tile"
+
+[[conditions]]
+target_pack_id = "{@packId}"
+resource_id = "tree_surface"
+resource_type = "structure_condition"
+
+[[conditions]]
+target_pack_id = "{@packId}"
+resource_id = "open_pit_height"
+resource_type = "structure_condition"
+
+[[conditions]]
+target_pack_id = "{@packId}"
+resource_id = "open_pit_spacing"
+resource_type = "structure_condition"

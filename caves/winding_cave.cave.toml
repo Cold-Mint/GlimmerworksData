@@ -1,0 +1,33 @@
+# A huge winding cave network that opens at the surface and descends deep into the world.
+# 一个从地表开口并深入世界底部的大型蜿蜒矿洞网络。
+seed_offset = 700
+spacing_tiles = 320
+min_depth_tiles = 120
+max_depth_tiles = 300
+radius_tiles = 5.0
+radius_variation = 0.36
+entrance_radius_multiplier = 1.35
+horizontal_amplitude_tiles = 55.0
+wave_length_tiles = 70.0
+secondary_wave_amplitude_scale = 0.32
+secondary_wave_length_scale = 0.43
+branch_count = 3
+branch_length_tiles = 40
+branch_radius_scale = 0.62
+branch_descent_per_tile = 0.32
+cavern_count = 4
+cavern_min_radius_tiles = 10.0
+cavern_max_radius_tiles = 20.0
+cavern_height_scale = 0.7
+cavern_min_depth_tiles = 40
+cavern_max_depth_tiles = 280
+cavern_wobble = 0.22
+cavern_ore_chance_multiplier = 1.8
+ore_chance = 0.12
+ore_min_depth_tiles = 30
+ore_max_depth_tiles = 300
+
+[ore_tile]
+target_pack_id = "{@packId}"
+resource_id = "copper_ore"
+resource_type = "tile"

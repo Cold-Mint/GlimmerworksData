@@ -13,6 +13,11 @@ max_fall_speed = 900.0
 sprite_z_order = 10
 sprite_color = "#58B4FF"
 
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "player"
+resource_type = "faction"
+
 # Bare-handed fallback when the selected hotbar slot is empty or its item does not
 # handle the use action. The hand can mine the ground layer.
 # 快捷栏为空或手持物品未处理操作时的徒手回退。手可以挖掘地面层。

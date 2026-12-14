@@ -23,6 +23,10 @@ resource_id = "oak_leaf"
 value = "Oak Leaves"
 
 [[string]]
+resource_id = "oak_leaf_apple"
+value = "Oak Leaves with Apples"
+
+[[string]]
 resource_id = "oak_item"
 value = "Oak"
 
@@ -97,6 +101,22 @@ value = "Player"
 [[string]]
 resource_id = "slime"
 value = "Slime"
+
+[[string]]
+resource_id = "ram_beast"
+value = "Ram Beast"
+
+[[string]]
+resource_id = "zombie"
+value = "Zombie"
+
+[[string]]
+resource_id = "skeleton"
+value = "Skeleton"
+
+[[string]]
+resource_id = "skeleton_bomb_launcher"
+value = "Bone Bomb Launcher"
 
 [[string]]
 resource_id = "pistol"
@@ -203,6 +223,10 @@ resource_id = "chest"
 value = "Chest"
 
 [[string]]
+resource_id = "loot_chest"
+value = "Abandoned Chest"
+
+[[string]]
 resource_id = "chest_item"
 value = "Chest"
 
@@ -301,6 +325,10 @@ value = "Wooden Club"
 [[string]]
 resource_id = "rotten_food"
 value = "Rotten Food"
+
+[[string]]
+resource_id = "rotten_food_bowl"
+value = "Bowl with Rotten Food"
 
 [[tag_string]]
 resource_id = "body_part"

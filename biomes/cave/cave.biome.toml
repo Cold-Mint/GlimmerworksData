@@ -23,6 +23,11 @@ resource_type = "biome_decorator"
 
 [[decorators]]
 target_pack_id = "{@packId}"
+resource_id = "cave_wall_fill"
+resource_type = "biome_decorator"
+
+[[decorators]]
+target_pack_id = "{@packId}"
 resource_id = "cave_wall_noise"
 resource_type = "biome_decorator"
 

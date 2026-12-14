@@ -1,0 +1,86 @@
+controller = "none"
+spawnable = true
+max_health = 80.0
+max_hunger = 0.0
+hunger_drain_per_second = 0.0
+starvation_damage_per_second = 0.0
+max_magic = 0.0
+magic_regen_per_second = 0.0
+move_speed = 75.0
+jump_speed = 380.0
+gravity = 1200.0
+max_fall_speed = 900.0
+sprite_z_order = 9
+sprite_color = "#4E7A3A"
+held_item_action = "main"
+
+# A zombie belongs to both the monster and undead factions.
+# 僵尸同时属于怪物与亡灵阵营。
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "monsters"
+resource_type = "faction"
+
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "undead"
+resource_type = "faction"
+
+# Slow, ranged hostile that keeps its distance and fires the held item.
+# 缓慢的远程敌对生物，会保持距离并使用持有物品开火。
+[ai]
+enabled = true
+target_range_tiles = 14.0
+# The zombie needs a clear line of sight before it can shoot.
+# 僵尸需要清晰视线才能开火。
+can_chase_through_walls = false
+attack_range_tiles = 9.0
+contact_attack_range_tiles = 1.0
+attack_damage = 8.0
+attack_cooldown_ticks = 50
+movement = "walk"
+hop_interval_ticks = 25
+jump_when_blocked = true
+
+# Any item resource can be used here: guns, melee weapons, magic items, tools, etc.
+# 这里可以填入任意物品资源：枪械、近战武器、魔法物品、工具等。
+[held_item]
+target_pack_id = "{@packId}"
+resource_id = "pistol"
+resource_type = "ranged_ability_item"
+
+[body_size]
+x = 12.0
+y = 28.0
+[sprite_size]
+x = 12.0
+y = 28.0
+[skeleton]
+target_pack_id = "{@packId}"
+resource_id = "zombie"
+resource_type = "skeleton"
+
+[skeletal_animation]
+target_pack_id = "{@packId}"
+resource_id = "humanoid"
+resource_type = "skeletal_animation"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "zombie"
+resource_type = "strings"
+
+[hurt_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "sound"
+
+[death_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "sound"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "zombie"
+resource_type = "loot_table"

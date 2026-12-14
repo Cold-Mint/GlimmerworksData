@@ -13,6 +13,31 @@ max_fall_speed = 900.0
 sprite_z_order = 8
 sprite_color = "#6DBE45"
 
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "monsters"
+resource_type = "faction"
+
+# Data-driven hostile AI. Any entity can opt in by adding the same table and a spawnable flag.
+# Distances are in tiles; cooldowns are in simulation ticks (25 ticks = 1 second).
+# 数据驱动的敌对 AI。任何实体只要添加同样的表并设置 spawnable，就能启用。
+# 距离单位为瓦片；冷却单位为模拟 Tick（25 Tick = 1 秒）。
+[ai]
+enabled = true
+target_range_tiles = 12.0
+# false means a wall breaks target acquisition; set true for wall-tracking creatures.
+# false 表示墙壁会中断目标锁定；需要隔墙追踪的生物可设为 true。
+can_chase_through_walls = false
+attack_range_tiles = 1.0
+contact_attack_range_tiles = 1.0
+attack_damage = 6.0
+attack_cooldown_ticks = 25
+# "hop" jumps toward the target; use "walk" for ground creatures that should run.
+# "hop" 朝目标跳跃；地面奔跑生物可使用 "walk"。
+movement = "hop"
+hop_interval_ticks = 18
+jump_when_blocked = true
+
 [body_size]
 x = 14.0
 y = 14.0

@@ -3,6 +3,15 @@ tags = ["food", "gel", "bowl"]
 consumable = true
 using_hunger_delta = 20.0
 cooldown_ticks = 20
+max_durability = 100.0
+durability_per_use = 1.0
+durability_decay_per_tick = 0.001
+durability_exhausted_whole_stack = true
+
+[durability_exhausted_target]
+target_pack_id = "{@packId}"
+resource_id = "rotten_food_bowl"
+resource_type = "material_item"
 
 [consume_result]
 target_pack_id = "{@packId}"
@@ -20,5 +29,14 @@ x = 0.0
 y = 0.0
 [material_layers.material]
 target_pack_id = "{@packId}"
-resource_id = "gel_bowl"
+resource_id = "bowl"
+resource_type = "material"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "food_in_the_bowl"
 resource_type = "material"

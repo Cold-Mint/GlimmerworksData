@@ -1,0 +1,97 @@
+controller = "none"
+spawnable = true
+max_health = 120.0
+max_hunger = 0.0
+hunger_drain_per_second = 0.0
+starvation_damage_per_second = 0.0
+max_magic = 0.0
+magic_regen_per_second = 0.0
+move_speed = 60.0
+jump_speed = 300.0
+gravity = 1200.0
+max_fall_speed = 900.0
+sprite_z_order = 9
+sprite_color = "#8A7355"
+
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "monsters"
+resource_type = "faction"
+
+# A heavy ground creature that charges the player and smashes through walls.
+# can_chase_through_walls lets it keep tracking the player through solid tiles, which is
+# what allows it to line up a charge against a wall and break through.
+# 一只会冲撞玩家并撞穿墙体的重型地面生物。can_chase_through_walls 让它能隔着实体
+# 方块持续锁定玩家，从而对准墙壁发动冲锋并将其撞穿。
+[ai]
+enabled = true
+target_range_tiles = 16.0
+can_chase_through_walls = true
+attack_range_tiles = 1.0
+contact_attack_range_tiles = 1.2
+attack_damage = 10.0
+attack_cooldown_ticks = 30
+movement = "walk"
+hop_interval_ticks = 25
+jump_when_blocked = true
+
+# The ram attack is data-driven and can be added to any entity's [ai] table.
+# 冲撞攻击由数据驱动，可以添加到任意实体的 [ai] 表中。
+[ai.ram]
+enabled = true
+# Start a charge when the player is within this distance (tiles).
+# 玩家进入该距离（瓦片）时开始冲锋。
+start_range_tiles = 8.0
+# Charge speed in pixels per second.
+# 冲锋速度，单位为像素/秒。
+speed = 430.0
+max_ticks = 18
+damage = 18.0
+# Ticks between two charges.
+# 两次冲锋之间的 Tick 间隔。
+cooldown_ticks = 80
+# Damage per impact against a blocking tile. Dirt breaks in one hit; stone needs two.
+# 每次撞击阻挡瓦片造成的伤害。泥土一击即碎，石头需要两次。
+tile_damage = 110.0
+# Contiguous tile columns damaged by one impact. Increase for thicker walls.
+# 一次撞击伤害的连续瓦片列数。墙体更厚时可提高该值。
+break_depth_tiles = 1
+# Ticks between two tile impacts while the charge is blocked.
+# 冲锋被阻挡时两次瓦片撞击之间的 Tick 间隔。
+tile_hit_interval_ticks = 5
+
+[body_size]
+x = 22.0
+y = 20.0
+[sprite_size]
+x = 22.0
+y = 20.0
+[skeleton]
+target_pack_id = "{@packId}"
+resource_id = "ram_beast"
+resource_type = "skeleton"
+
+[skeletal_animation]
+target_pack_id = "{@packId}"
+resource_id = "humanoid"
+resource_type = "skeletal_animation"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "ram_beast"
+resource_type = "strings"
+
+[hurt_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "sound"
+
+[death_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "sound"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "ram_beast"
+resource_type = "loot_table"

@@ -1,0 +1,86 @@
+controller = "none"
+spawnable = true
+max_health = 70.0
+max_hunger = 0.0
+hunger_drain_per_second = 0.0
+starvation_damage_per_second = 0.0
+max_magic = 0.0
+magic_regen_per_second = 0.0
+move_speed = 90.0
+jump_speed = 400.0
+gravity = 1200.0
+max_fall_speed = 900.0
+sprite_z_order = 9
+sprite_color = "#E8E4D8"
+held_item_action = "main"
+
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "monsters"
+resource_type = "faction"
+
+[[factions]]
+target_pack_id = "{@packId}"
+resource_id = "undead"
+resource_type = "faction"
+
+# The skeleton glows in the dark.
+# 骷髅在黑暗中会发光。
+[light]
+range = 7.0
+intensity = 0.8
+
+[light.color]
+r = 185
+g = 225
+b = 255
+
+[ai]
+enabled = true
+target_range_tiles = 16.0
+can_chase_through_walls = false
+attack_range_tiles = 12.0
+contact_attack_range_tiles = 1.0
+attack_damage = 10.0
+attack_cooldown_ticks = 60
+movement = "walk"
+hop_interval_ticks = 25
+jump_when_blocked = true
+
+# The skeleton carries a glowing explosive launcher.
+# 骷髅携带一把会发光的爆炸发射器。
+[held_item]
+target_pack_id = "{@packId}"
+resource_id = "skeleton_bomb_launcher"
+resource_type = "ranged_ability_item"
+
+[body_size]
+x = 12.0
+y = 28.0
+[sprite_size]
+x = 12.0
+y = 28.0
+[skeleton]
+target_pack_id = "{@packId}"
+resource_id = "skeleton"
+resource_type = "skeleton"
+
+[skeletal_animation]
+target_pack_id = "{@packId}"
+resource_id = "humanoid"
+resource_type = "skeletal_animation"
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "skeleton"
+resource_type = "strings"
+
+[hurt_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_hit"
+resource_type = "sound"
+
+[death_sound]
+target_pack_id = "{@packId}"
+resource_id = "creature_death"
+resource_type = "sound"

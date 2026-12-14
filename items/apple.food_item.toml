@@ -5,7 +5,7 @@ using_hunger_delta = 20.0
 cooldown_ticks = 20
 max_durability = 100.0
 durability_per_use = 1.0
-durability_decay_per_tick = 1.0
+durability_decay_per_tick = 0.001
 durability_exhausted_whole_stack = true
 
 [durability_exhausted_target]

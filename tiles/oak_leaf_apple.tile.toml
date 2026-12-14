@@ -1,0 +1,46 @@
+tile_layer_type = 8
+collision_mask = 0
+hardness = 10.0
+mining_hunger_cost = 1.0
+
+# Leaves dim skylight without fully blocking it.
+# 树叶会削弱天光，但不会完全挡住。
+light_opacity = 2
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf_apple"
+resource_type = "strings"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf"
+resource_type = "material"
+
+[[material_layers]]
+[material_layers.offset_pixels]
+x = 0.0
+y = 0.0
+[material_layers.material]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf_apple"
+resource_type = "material"
+
+[loot_table]
+target_pack_id = "{@packId}"
+resource_id = "oak_leaf_apple"
+resource_type = "loot_table"
+
+[break_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_break"
+resource_type = "sound"
+
+[hit_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_hit"
+resource_type = "sound"

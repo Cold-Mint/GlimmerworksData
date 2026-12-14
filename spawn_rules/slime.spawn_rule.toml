@@ -1,0 +1,26 @@
+# Slimes spawn in dark surface areas and caves.
+# 史莱姆在黑暗的地表区域与洞穴中生成。
+max_alive = 4
+spawn_interval_ticks = 250
+group_min = 1
+group_max = 2
+min_light = 0
+max_light = 7
+min_player_distance_tiles = 8.0
+max_player_distance_tiles = 20.0
+vertical_range_tiles = 8
+
+[entity]
+target_pack_id = "{@packId}"
+resource_id = "slime"
+resource_type = "entity"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "plains"
+resource_type = "biome"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "cave"
+resource_type = "biome"

@@ -1,6 +1,7 @@
 item_rarity = "Common"
 tags = ["weapon", "melee", "tool", "club"]
 damage = 12.0
+friendly_fire = false
 cooldown_ticks = 10
 can_use_alone = true
 rotate_to_cursor = true

@@ -1,0 +1,11 @@
+# Guarantees a stone wall behind every solid cave cell. The noise decorator can
+# add variation on top, but no cell is left with the black void-wall fallback.
+# 保证洞穴区域的每个实体格子都有石头背景墙。噪声装饰器可以在其上增加变化，
+# 但不会再留下黑色的虚空墙兜底。
+type = "fill"
+layer = 1
+
+[tile]
+resource_type = "tile"
+target_pack_id = "{@packId}"
+resource_id = "stone_wall"

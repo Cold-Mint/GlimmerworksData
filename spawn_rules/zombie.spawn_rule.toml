@@ -1,0 +1,26 @@
+# Zombies require darkness and spawn less often than slimes.
+# 僵尸需要黑暗环境，生成频率低于史莱姆。
+max_alive = 3
+spawn_interval_ticks = 500
+group_min = 1
+group_max = 1
+min_light = 0
+max_light = 4
+min_player_distance_tiles = 10.0
+max_player_distance_tiles = 24.0
+vertical_range_tiles = 10
+
+[entity]
+target_pack_id = "{@packId}"
+resource_id = "zombie"
+resource_type = "entity"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "plains"
+resource_type = "biome"
+
+[[biomes]]
+target_pack_id = "{@packId}"
+resource_id = "cave"
+resource_type = "biome"

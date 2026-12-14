@@ -1,0 +1,18 @@
+# The player faction treats monsters and undead as hostile.
+# Relations are symmetric, so declaring hostility on either side is enough.
+# 玩家阵营将怪物与亡灵视为敌对。关系是双向的，任意一方声明即可。
+[[relations]]
+stance = "hostile"
+
+[relations.faction]
+target_pack_id = "{@packId}"
+resource_id = "monsters"
+resource_type = "faction"
+
+[[relations]]
+stance = "hostile"
+
+[relations.faction]
+target_pack_id = "{@packId}"
+resource_id = "undead"
+resource_type = "faction"

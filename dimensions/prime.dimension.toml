@@ -52,6 +52,21 @@ target_pack_id = "{@packId}"
 resource_id = "oak_tree"
 resource_type = "structure"
 
+[[structures]]
+target_pack_id = "{@packId}"
+resource_id = "open_pit_mine"
+resource_type = "structure"
+
+[[structures]]
+target_pack_id = "{@packId}"
+resource_id = "treasure_chest"
+resource_type = "structure"
+
+[[caves]]
+target_pack_id = "{@packId}"
+resource_id = "winding_cave"
+resource_type = "cave"
+
 # Day/night sky light. 0 is midnight, 0.5 is noon.
 # 昼夜天空光。0 为午夜，0.5 为中午。
 [lighting]
