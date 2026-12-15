@@ -1,6 +1,8 @@
 item_rarity = "Common"
-tags = ["ability", "module", "spread"]
-projectile_count = 3
+tags = ["ability", "module", "decoration", "spread"]
+# Adds 2 projectiles to the base count of 1, firing 3 projectiles per shot.
+# 在基础 1 发的基础上增加 2 发，使每次射击发射 3 发弹丸。
+projectile_count_bonus = 2
 can_use_alone = false
 max_durability = 0.0
 

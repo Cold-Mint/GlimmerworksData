@@ -1,7 +1,7 @@
 item_rarity = "Rare"
-tags = ["ability", "module", "projectile"]
-# Multiplies the fired projectile's speed.
-# 提高发射出的抛射体速度倍率。
+tags = ["ability", "module", "decoration", "projectile"]
+# Multiplies the fired projectile's speed by 50%.
+# 使发射出的抛射体速度提高 50%。
 projectile_speed_multiplier = 1.5
 can_use_alone = false
 max_durability = 0.0

@@ -152,7 +152,7 @@ value = "动能伤害模块"
 
 [[string]]
 resource_id = "bomb_explosion"
-value = "爆炸载荷模块"
+value = "爆炸强化模块"
 
 [[string]]
 resource_id = "spread_angle"
@@ -184,7 +184,7 @@ value = "重型抛射模块。冷却时间较长，默认发射炸弹抛射体�
 
 [[string]]
 resource_id = "bullet_projectile_description"
-value = "子弹抛射体。高速、远射程的轻型抛射体。"
+value = "子弹抛射体。高速、存在时间较长的轻型抛射体。"
 
 [[string]]
 resource_id = "bomb_projectile_description"
@@ -200,7 +200,7 @@ value = "动能伤害模块。提高弹丸命中时造成的直接伤害，多�
 
 [[string]]
 resource_id = "bomb_explosion_description"
-value = "爆炸载荷模块。弹丸命中或到达射程终点时爆炸，伤害生物并破坏瓦片。"
+value = "爆炸强化模块。提高抛射体的爆炸半径、生物伤害与破块能力。"
 
 [[string]]
 resource_id = "spread_angle_description"
@@ -212,7 +212,7 @@ value = "散射数量模块。让一次射击发射多发弹丸，需要搭配�
 
 [[string]]
 resource_id = "sticky_description"
-value = "黏性模块。让弹丸命中瓦片或到达射程终点后停在原地，而不是立刻消失。与定时爆炸模块组合可制作定时黏性炸弹。"
+value = "黏性模块。让弹丸命中瓦片或存在时间结束后停在原地，而不是立刻消失。与定时爆炸模块组合可制作定时黏性炸弹。"
 
 [[string]]
 resource_id = "timed_explosion_description"
@@ -441,6 +441,30 @@ value = "腐烂的食物"
 [[string]]
 resource_id = "rotten_food_bowl"
 value = "装有腐烂食物的碗"
+
+[[string]]
+resource_id = "cooldown_reduction"
+value = "冷却缩减模块"
+
+[[string]]
+resource_id = "durability_saver"
+value = "耐久节省模块"
+
+[[string]]
+resource_id = "decay_resistance"
+value = "抗磨损模块"
+
+[[string]]
+resource_id = "cooldown_reduction_description"
+value = "能力装饰模块。将目标能力的冷却时间减半，再减少 1 Tick。"
+
+[[string]]
+resource_id = "durability_saver_description"
+value = "能力装饰模块。使目标能力每次使用的耐久消耗减少 0.5。"
+
+[[string]]
+resource_id = "decay_resistance_description"
+value = "能力装饰模块。使目标能力每 Tick 的耐久损耗减少 0.01。"
 
 [[tag_string]]
 resource_id = "body_part"

@@ -152,7 +152,7 @@ value = "Kinetic Damage Module"
 
 [[string]]
 resource_id = "bomb_explosion"
-value = "Explosion Payload Module"
+value = "Explosion Amplifier Module"
 
 [[string]]
 resource_id = "spread_angle"
@@ -184,7 +184,7 @@ value = "Heavy projectile module. Longer cooldown; fires the bomb projectile by 
 
 [[string]]
 resource_id = "bullet_projectile_description"
-value = "Bullet projectile. A fast, long-range light projectile."
+value = "Bullet projectile. A fast light projectile with a longer lifetime."
 
 [[string]]
 resource_id = "bomb_projectile_description"
@@ -200,7 +200,7 @@ value = "Kinetic damage module. Adds direct impact damage; multiple modules stac
 
 [[string]]
 resource_id = "bomb_explosion_description"
-value = "Explosion payload module. Detonates on impact or at the end of its range, damaging creatures and tiles."
+value = "Explosion amplifier module. Increases projectile explosion radius, creature damage and tile damage."
 
 [[string]]
 resource_id = "spread_angle_description"
@@ -212,7 +212,7 @@ value = "Projectile count module. Fires multiple projectiles per shot; combines 
 
 [[string]]
 resource_id = "sticky_description"
-value = "Sticky module. Makes a projectile stop in place when it hits a tile or reaches the end of its range instead of disappearing. Combine with a timed explosion module for a sticky timed bomb."
+value = "Sticky module. Makes a projectile stop in place when it hits a tile or its lifetime expires instead of disappearing. Combine with a timed explosion module for a sticky timed bomb."
 
 [[string]]
 resource_id = "timed_explosion_description"
@@ -441,6 +441,30 @@ value = "Rotten Food"
 [[string]]
 resource_id = "rotten_food_bowl"
 value = "Bowl with Rotten Food"
+
+[[string]]
+resource_id = "cooldown_reduction"
+value = "Cooldown Reduction Module"
+
+[[string]]
+resource_id = "durability_saver"
+value = "Durability Saver Module"
+
+[[string]]
+resource_id = "decay_resistance"
+value = "Decay Resistance Module"
+
+[[string]]
+resource_id = "cooldown_reduction_description"
+value = "Ability decoration module. Halves the target ability's cooldown and then reduces it by 1 tick."
+
+[[string]]
+resource_id = "durability_saver_description"
+value = "Ability decoration module. Reduces the target ability's durability cost per use by 0.5."
+
+[[string]]
+resource_id = "decay_resistance_description"
+value = "Ability decoration module. Reduces the target ability's durability decay per tick by 0.01."
 
 [[tag_string]]
 resource_id = "body_part"

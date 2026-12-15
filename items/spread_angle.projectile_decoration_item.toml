@@ -1,6 +1,8 @@
 item_rarity = "Common"
-tags = ["ability", "module", "spread"]
-spread_angle_degrees = 30.0
+tags = ["ability", "module", "decoration", "spread"]
+# Adds 30 degrees of total spread around the aim direction.
+# 围绕瞄准方向增加 30 度的总散射角度。
+spread_angle_bonus_degrees = 30.0
 can_use_alone = false
 max_durability = 0.0
 

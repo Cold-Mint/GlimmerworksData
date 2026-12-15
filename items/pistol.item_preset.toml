@@ -1,5 +1,5 @@
-# A complete pistol: the composable pistol body with its shooting module installed.
-# 完整的手枪：手枪主体加装射击模块。
+# A complete pistol built around the light launcher ability.
+# 完整的手枪：以轻型发射器能力为核心。
 count = 1
 
 [item]
@@ -10,14 +10,4 @@ resource_type = "composable_item"
 [[abilities]]
 target_pack_id = "{@packId}"
 resource_id = "light_trigger"
-resource_type = "projectile_ability_item"
-
-[[abilities]]
-target_pack_id = "{@packId}"
-resource_id = "use_sound"
-resource_type = "use_sound_module"
-
-[[abilities]]
-target_pack_id = "{@packId}"
-resource_id = "kinetic_damage"
-resource_type = "damage_module"
+resource_type = "launcher_ability_item"

@@ -1,0 +1,17 @@
+item_rarity = "Uncommon"
+tags = ["ability", "module", "decoration", "durability"]
+# Reduces the target ability's durability cost per use by 0.5.
+# 使目标能力每次使用的耐久消耗减少 0.5。
+durability_per_use_delta = -0.5
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "durability_saver"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "durability_saver_description"
+resource_type = "strings"

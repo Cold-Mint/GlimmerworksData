@@ -1,7 +1,8 @@
 item_rarity = "Uncommon"
-tags = ["ability", "module", "sticky"]
-# Sticky projectiles stop in place when they hit a tile or reach the end of their range.
-# 黏性弹丸命中瓦片或到达射程终点后会停在原地。
+tags = ["ability", "module", "decoration", "sticky"]
+# Sticky targets bitmask: 1 = walls, 2 = entities, 3 = both.
+# 黏附目标位掩码：1 = 墙壁，2 = 实体，3 = 两者。
+sticky = 3
 can_use_alone = false
 max_durability = 0.0
 

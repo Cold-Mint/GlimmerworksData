@@ -1,22 +1,24 @@
 item_rarity = "Rare"
 tags = ["ability", "module", "trigger", "ranged", "light"]
-# The trigger selects the base projectile resource; passive modules modify it.
-# 触发器选择基础抛射体资源，被动模块在其基础上进行修改。
+# The launcher selects the base projectile resource fired by this ability.
+# 发射器选择该能力发射的基础抛射体资源。
 cooldown_ticks = 6
 can_use_alone = false
 max_durability = 0.0
+projectile_count = 1
+spread_angle_degrees = 0.0
 
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "light_trigger"
 resource_type = "strings"
 
-[projectile]
-target_pack_id = "{@packId}"
-resource_id = "bullet_projectile"
-resource_type = "projectile"
-
 [description]
 target_pack_id = "{@packId}"
 resource_id = "light_trigger_description"
 resource_type = "strings"
+
+[projectile]
+target_pack_id = "{@packId}"
+resource_id = "bullet_projectile"
+resource_type = "projectile"

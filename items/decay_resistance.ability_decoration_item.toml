@@ -1,0 +1,17 @@
+item_rarity = "Common"
+tags = ["ability", "module", "decoration", "durability"]
+# Reduces the target ability's durability decay per tick by 0.01.
+# 使目标能力每 Tick 的耐久损耗减少 0.01。
+durability_decay_per_tick_delta = -0.01
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "decay_resistance"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "decay_resistance_description"
+resource_type = "strings"

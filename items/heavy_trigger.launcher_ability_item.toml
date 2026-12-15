@@ -1,22 +1,24 @@
 item_rarity = "Epic"
 tags = ["ability", "module", "trigger", "ranged", "heavy"]
-# Slow, heavy trigger used by explosive launchers.
-# 爆炸发射器使用的慢速重型触发器。
+# Slow, heavy launcher used by explosive weapons.
+# 爆炸武器使用的慢速重型发射器。
 cooldown_ticks = 50
 can_use_alone = false
 max_durability = 0.0
+projectile_count = 1
+spread_angle_degrees = 0.0
 
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "heavy_trigger"
 resource_type = "strings"
 
-[projectile]
-target_pack_id = "{@packId}"
-resource_id = "bomb_projectile"
-resource_type = "projectile"
-
 [description]
 target_pack_id = "{@packId}"
 resource_id = "heavy_trigger_description"
 resource_type = "strings"
+
+[projectile]
+target_pack_id = "{@packId}"
+resource_id = "bomb_projectile"
+resource_type = "projectile"

@@ -1,0 +1,18 @@
+item_rarity = "Rare"
+tags = ["ability", "module", "decoration", "cooldown"]
+# Halves the target ability's cooldown, then subtracts 1 tick.
+# 将目标能力冷却时间减半，再减少 1 Tick。
+cooldown_ticks_multiplier = 0.5
+cooldown_ticks_delta = -1
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "cooldown_reduction"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "cooldown_reduction_description"
+resource_type = "strings"

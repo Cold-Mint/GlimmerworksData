@@ -1,6 +1,11 @@
 friendly_fire = false
-projectile_speed = 850.0
-range = 18.0
+can_damage_self = false
+projectile_speed = 16.0
+lifetime_ticks = 8
+damage = 25.0
+damage_type = "Physical"
+sticky = 0
+fuse_delay_ticks = 0
 
 [display_name]
 target_pack_id = "{@packId}"
