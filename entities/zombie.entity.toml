@@ -1,6 +1,6 @@
 controller = "none"
 spawnable = true
-max_health = 80.0
+max_health = 75.0
 max_hunger = 0.0
 hunger_drain_per_second = 0.0
 starvation_damage_per_second = 0.0
@@ -34,10 +34,10 @@ target_range_tiles = 14.0
 # The zombie needs a clear line of sight before it can shoot.
 # 僵尸需要清晰视线才能开火。
 can_chase_through_walls = false
-attack_range_tiles = 9.0
+attack_range_tiles = 8.0
 contact_attack_range_tiles = 1.0
-attack_damage = 8.0
-attack_cooldown_ticks = 50
+attack_damage = 7.0
+attack_cooldown_ticks = 60
 movement = "walk"
 hop_interval_ticks = 25
 jump_when_blocked = true

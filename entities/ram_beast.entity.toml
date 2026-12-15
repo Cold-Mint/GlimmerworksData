@@ -29,8 +29,8 @@ target_range_tiles = 16.0
 can_chase_through_walls = true
 attack_range_tiles = 1.0
 contact_attack_range_tiles = 1.2
-attack_damage = 10.0
-attack_cooldown_ticks = 30
+attack_damage = 8.0
+attack_cooldown_ticks = 35
 movement = "walk"
 hop_interval_ticks = 25
 jump_when_blocked = true
@@ -45,14 +45,14 @@ start_range_tiles = 8.0
 # Charge speed in pixels per second.
 # 冲锋速度，单位为像素/秒。
 speed = 430.0
-max_ticks = 18
-damage = 18.0
+max_ticks = 14
+damage = 16.0
 # Ticks between two charges.
 # 两次冲锋之间的 Tick 间隔。
-cooldown_ticks = 80
+cooldown_ticks = 90
 # Damage per impact against a blocking tile. Dirt breaks in one hit; stone needs two.
 # 每次撞击阻挡瓦片造成的伤害。泥土一击即碎，石头需要两次。
-tile_damage = 110.0
+tile_damage = 90.0
 # Contiguous tile columns damaged by one impact. Increase for thicker walls.
 # 一次撞击伤害的连续瓦片列数。墙体更厚时可提高该值。
 break_depth_tiles = 1

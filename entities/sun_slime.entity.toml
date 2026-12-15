@@ -1,6 +1,6 @@
 controller = "none"
 spawnable = true
-max_health = 40.0
+max_health = 35.0
 max_hunger = 0.0
 hunger_drain_per_second = 0.0
 starvation_damage_per_second = 0.0
@@ -35,7 +35,7 @@ target_range_tiles = 10.0
 can_chase_through_walls = false
 attack_range_tiles = 1.0
 contact_attack_range_tiles = 1.0
-attack_damage = 5.0
+attack_damage = 4.0
 attack_cooldown_ticks = 25
 movement = "hop"
 hop_interval_ticks = 15

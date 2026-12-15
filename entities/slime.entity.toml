@@ -1,6 +1,6 @@
 controller = "none"
 spawnable = true
-max_health = 60.0
+max_health = 50.0
 max_hunger = 100.0
 hunger_drain_per_second = 0.5
 starvation_damage_per_second = 1.0
@@ -30,7 +30,7 @@ target_range_tiles = 12.0
 can_chase_through_walls = false
 attack_range_tiles = 1.0
 contact_attack_range_tiles = 1.0
-attack_damage = 6.0
+attack_damage = 5.0
 attack_cooldown_ticks = 25
 # "hop" jumps toward the target; use "walk" for ground creatures that should run.
 # "hop" 朝目标跳跃；地面奔跑生物可使用 "walk"。

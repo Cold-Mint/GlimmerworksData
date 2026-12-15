@@ -135,12 +135,12 @@ resource_id = "pistol"
 value = "Pistol"
 
 [[string]]
-resource_id = "bullet_projectile"
-value = "Bullet Projectile"
+resource_id = "decay"
+value = "Decay"
 
 [[string]]
-resource_id = "bomb_projectile"
-value = "Bomb Projectile"
+resource_id = "anger_curse"
+value = "Anger Curse"
 
 [[string]]
 resource_id = "accelerator"
@@ -176,19 +176,51 @@ value = "Use Sound"
 
 [[string]]
 resource_id = "light_trigger_description"
-value = "Light projectile module. Sets the composable weapon's cooldown and fires the bullet projectile by default; pair it with damage and projectile modifier modules."
+value = "Light projectile module. Sets the composable weapon's cooldown and fires Decay by default; pair it with damage and projectile modifier modules."
 
 [[string]]
 resource_id = "heavy_trigger_description"
-value = "Heavy projectile module. Longer cooldown; fires the bomb projectile by default and pairs well with an explosion payload module."
+value = "Heavy projectile module. Longer cooldown; fires Anger Curse by default and pairs well with an explosion payload module."
 
 [[string]]
-resource_id = "bullet_projectile_description"
-value = "Bullet projectile. A fast light projectile with a longer lifetime."
+resource_id = "decay_description"
+value = "Decay. A fast, lightweight projectile that damages the first target it hits."
 
 [[string]]
-resource_id = "bomb_projectile_description"
-value = "Bomb projectile. A slower projectile that emits a warm glow while flying."
+resource_id = "anger_curse_description"
+value = "Anger Curse. A slower explosive projectile that detonates on impact or when its lifetime expires, emitting a warm glow while flying."
+
+[[string]]
+resource_id = "ice"
+value = "Ice"
+
+[[string]]
+resource_id = "ice_description"
+value = "Ice. A slower magical projectile that emits a cold blue glow while flying."
+
+[[string]]
+resource_id = "ice_trigger"
+value = "Ice Trigger"
+
+[[string]]
+resource_id = "ice_trigger_description"
+value = "Ice launcher ability. Fires the Ice projectile by default."
+
+[[string]]
+resource_id = "frost_launcher"
+value = "Frost Launcher"
+
+[[string]]
+resource_id = "frost_launcher_description"
+value = "Frost launcher body. Accepts an ice launcher ability and projectile decorations."
+
+[[string]]
+resource_id = "ice_detonate"
+value = "Ice Detonator"
+
+[[string]]
+resource_id = "ice_detonate_description"
+value = "Right-click to detonate all stuck ice projectiles owned by the player."
 
 [[string]]
 resource_id = "accelerator_description"
@@ -456,7 +488,7 @@ value = "Decay Resistance Module"
 
 [[string]]
 resource_id = "cooldown_reduction_description"
-value = "Ability decoration module. Halves the target ability's cooldown and then reduces it by 1 tick."
+value = "Ability decoration module. Reduces the target ability's cooldown to 75% and then reduces it by 1 tick."
 
 [[string]]
 resource_id = "durability_saver_description"

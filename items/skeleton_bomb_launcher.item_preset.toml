@@ -1,5 +1,3 @@
-# A complete skeleton bomb launcher built around the heavy launcher ability.
-# 完整的骨制炸弹发射器：以重型发射器能力为核心。
 count = 1
 
 [item]
@@ -11,3 +9,10 @@ resource_type = "composable_item"
 target_pack_id = "{@packId}"
 resource_id = "heavy_trigger"
 resource_type = "launcher_ability_item"
+
+# Play the sound effect after successful launch.
+# 在发射成功后播放音效。
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "use_sound"
+resource_type = "use_sound_ability_item"

@@ -2,7 +2,6 @@ item_rarity = "Epic"
 tags = ["ability", "module", "trigger", "ranged", "heavy"]
 # Slow, heavy launcher used by explosive weapons.
 # 爆炸武器使用的慢速重型发射器。
-cooldown_ticks = 50
 can_use_alone = false
 max_durability = 0.0
 projectile_count = 1
@@ -20,5 +19,5 @@ resource_type = "strings"
 
 [projectile]
 target_pack_id = "{@packId}"
-resource_id = "bomb_projectile"
+resource_id = "anger_curse"
 resource_type = "projectile"

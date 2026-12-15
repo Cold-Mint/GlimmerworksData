@@ -1,0 +1,18 @@
+item_rarity = "Rare"
+tags = ["ability", "trigger", "ice", "explosive"]
+action = "Secondary"
+require_stuck = true
+only_owner = true
+max_range_tiles = 0.0
+can_use_alone = false
+max_durability = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "ice_detonate"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "ice_detonate_description"
+resource_type = "strings"

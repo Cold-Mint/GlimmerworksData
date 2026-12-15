@@ -1,5 +1,6 @@
 item_rarity = "Rare"
 tags = ["weapon", "ranged", "tool"]
+cooldown_ticks = 10
 max_ability_slots = 8
 max_durability = 100.0
 
@@ -21,3 +22,8 @@ resource_type = "material"
 target_pack_id = "{@packId}"
 resource_id = "pistol_description"
 resource_type = "strings"
+
+[error_sound]
+target_pack_id = "{@packId}"
+resource_id = "tile_hit"
+resource_type = "sound"

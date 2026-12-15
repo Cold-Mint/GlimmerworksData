@@ -135,12 +135,12 @@ resource_id = "pistol"
 value = "手枪"
 
 [[string]]
-resource_id = "bullet_projectile"
-value = "子弹抛射体"
+resource_id = "decay"
+value = "腐朽"
 
 [[string]]
-resource_id = "bomb_projectile"
-value = "炸弹抛射体"
+resource_id = "anger_curse"
+value = "愤怒诅咒"
 
 [[string]]
 resource_id = "accelerator"
@@ -176,19 +176,51 @@ value = "使用时音效"
 
 [[string]]
 resource_id = "light_trigger_description"
-value = "轻型抛射模块。决定可组合武器的冷却时间，默认发射子弹抛射体；可搭配伤害与弹体改装模块。"
+value = "轻型抛射模块。决定可组合武器的冷却时间，默认发射腐朽；可搭配伤害与弹体改装模块。"
 
 [[string]]
 resource_id = "heavy_trigger_description"
-value = "重型抛射模块。冷却时间较长，默认发射炸弹抛射体，适合搭配爆炸载荷模块。"
+value = "重型抛射模块。冷却时间较长，默认发射愤怒诅咒，适合搭配爆炸载荷模块。"
 
 [[string]]
-resource_id = "bullet_projectile_description"
-value = "子弹抛射体。高速、存在时间较长的轻型抛射体。"
+resource_id = "decay_description"
+value = "腐朽。高速飞行的轻型抛射体，命中时伤害第一个目标。"
 
 [[string]]
-resource_id = "bomb_projectile_description"
-value = "炸弹抛射体。速度较慢，飞行时会发出暖色光照。"
+resource_id = "anger_curse_description"
+value = "愤怒诅咒。速度较慢的爆炸抛射体，命中或存在时间结束时爆炸，飞行时会发出暖色光照。"
+
+[[string]]
+resource_id = "ice"
+value = "寒冰"
+
+[[string]]
+resource_id = "ice_description"
+value = "寒冰。速度较慢的魔法抛射体，飞行时会发出冰冷蓝光。"
+
+[[string]]
+resource_id = "ice_trigger"
+value = "寒冰触发器"
+
+[[string]]
+resource_id = "ice_trigger_description"
+value = "寒冰发射器能力。默认发射寒冰抛射体。"
+
+[[string]]
+resource_id = "frost_launcher"
+value = "寒冰发射器"
+
+[[string]]
+resource_id = "frost_launcher_description"
+value = "寒冰发射器主体。可安装寒冰发射器能力与抛射体装饰模块。"
+
+[[string]]
+resource_id = "ice_detonate"
+value = "寒冰引爆器"
+
+[[string]]
+resource_id = "ice_detonate_description"
+value = "按下右键引爆所有插在墙上的己方寒冰抛射体。"
 
 [[string]]
 resource_id = "accelerator_description"
@@ -456,7 +488,7 @@ value = "抗磨损模块"
 
 [[string]]
 resource_id = "cooldown_reduction_description"
-value = "能力装饰模块。将目标能力的冷却时间减半，再减少 1 Tick。"
+value = "能力装饰模块。将目标能力的冷却时间缩短至 75%，再减少 1 Tick。"
 
 [[string]]
 resource_id = "durability_saver_description"

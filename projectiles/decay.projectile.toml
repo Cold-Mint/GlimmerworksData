@@ -1,20 +1,21 @@
 friendly_fire = false
 can_damage_self = false
+rotate_material_to_velocity = true
 projectile_speed = 16.0
-lifetime_ticks = 8
-damage = 25.0
+lifetime_ticks = 20
+damage = 18.0
 damage_type = "Physical"
 sticky = 0
 fuse_delay_ticks = 0
 
 [display_name]
 target_pack_id = "{@packId}"
-resource_id = "bullet_projectile"
+resource_id = "decay"
 resource_type = "strings"
 
 [description]
 target_pack_id = "{@packId}"
-resource_id = "bullet_projectile_description"
+resource_id = "decay_description"
 resource_type = "strings"
 
 [[material_layers]]
@@ -23,5 +24,5 @@ x = 0.0
 y = 0.0
 [material_layers.material]
 target_pack_id = "{@packId}"
-resource_id = "bullet_projectile"
+resource_id = "decay"
 resource_type = "material"

@@ -1,0 +1,23 @@
+# A complete frost launcher built around the ice launcher ability.
+# 完整的寒冰发射器：以寒冰发射器能力为核心。
+count = 1
+
+[item]
+target_pack_id = "{@packId}"
+resource_id = "frost_launcher"
+resource_type = "composable_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "ice_trigger"
+resource_type = "launcher_ability_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "use_sound"
+resource_type = "use_sound_ability_item"
+
+[[abilities]]
+target_pack_id = "{@packId}"
+resource_id = "ice_detonate"
+resource_type = "detonate_projectile_ability_item"

@@ -1,25 +1,34 @@
 friendly_fire = false
 can_damage_self = false
-projectile_speed = 5.0
+rotate_material_to_velocity = true
+projectile_speed = 28.0
 lifetime_ticks = 16
-damage = 0.0
-damage_type = "Physical"
-sticky = 0
+damage = 16.0
+damage_type = "Magical"
+tile_damage = 3.0
+sticky = 1
+auto_detonate = false
 fuse_delay_ticks = 0
-explosion_radius_tiles = 3.5
-explosion_damage = 25.0
-explosion_damage_type = "Physical"
-explosion_tile_damage = 120.0
+trail_length_pixels = 22.0
+explosion_radius_tiles = 2.0
+explosion_damage = 20.0
+explosion_damage_type = "Magical"
+explosion_tile_damage = 60.0
 
 [display_name]
 target_pack_id = "{@packId}"
-resource_id = "bomb_projectile"
+resource_id = "ice"
 resource_type = "strings"
 
 [description]
 target_pack_id = "{@packId}"
-resource_id = "bomb_projectile_description"
+resource_id = "ice_description"
 resource_type = "strings"
+
+[impact_effect]
+target_pack_id = "{@packId}"
+resource_id = "ice_shatter"
+resource_type = "particle_effect"
 
 [explosion_sound]
 target_pack_id = "{@packId}"
@@ -32,5 +41,5 @@ x = 0.0
 y = 0.0
 [material_layers.material]
 target_pack_id = "{@packId}"
-resource_id = "bomb_projectile"
+resource_id = "ice"
 resource_type = "material"

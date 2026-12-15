@@ -1,0 +1,83 @@
+# Ice shard fragments.
+# 冰晶碎片。
+[[emitters]]
+[emitters.material]
+target_pack_id = "{@packId}"
+resource_id = "ice_shard"
+resource_type = "material"
+count_min = 7
+count_max = 12
+lifetime_seconds_min = 0.25
+lifetime_seconds_max = 0.5
+speed_min = 50.0
+speed_max = 140.0
+direction_spread_degrees = 150.0
+position_spread_pixels = 3.0
+gravity = 240.0
+drag = 1.2
+scale_start_min = 0.35
+scale_start_max = 0.75
+scale_end_min = 0.05
+scale_end_max = 0.15
+rotation_degrees_min = 0.0
+rotation_degrees_max = 360.0
+spin_degrees_per_second_min = -540.0
+spin_degrees_per_second_max = 540.0
+start_color = "#FFFFFFFF"
+end_color = "#B8E8FF00"
+
+# Bright impact flash.
+# 命中亮闪。
+[[emitters]]
+[emitters.material]
+target_pack_id = "{@packId}"
+resource_id = "particle_glow"
+resource_type = "material"
+count_min = 1
+count_max = 2
+lifetime_seconds_min = 0.08
+lifetime_seconds_max = 0.14
+speed_min = 10.0
+speed_max = 35.0
+direction_spread_degrees = 360.0
+position_spread_pixels = 2.0
+gravity = 0.0
+drag = 5.0
+scale_start_min = 3.0
+scale_start_max = 5.0
+scale_end_min = 1.0
+scale_end_max = 2.0
+rotation_degrees_min = 0.0
+rotation_degrees_max = 0.0
+spin_degrees_per_second_min = 0.0
+spin_degrees_per_second_max = 0.0
+start_color = "#E8FBFFE0"
+end_color = "#B8E8FF80"
+
+# Slow frost mist.
+# 缓慢扩散的寒气。
+[[emitters]]
+[emitters.material]
+target_pack_id = "{@packId}"
+resource_id = "particle_glow"
+resource_type = "material"
+count_min = 3
+count_max = 6
+lifetime_seconds_min = 0.45
+lifetime_seconds_max = 0.8
+speed_min = 12.0
+speed_max = 45.0
+direction_spread_degrees = 360.0
+position_spread_pixels = 6.0
+gravity = -20.0
+drag = 2.5
+scale_start_min = 0.8
+scale_start_max = 1.4
+scale_end_min = 2.2
+scale_end_max = 3.2
+rotation_degrees_min = 0.0
+rotation_degrees_max = 360.0
+spin_degrees_per_second_min = -60.0
+spin_degrees_per_second_max = 60.0
+start_color = "#9CD8FF90"
+end_color = "#9CD8FF00"

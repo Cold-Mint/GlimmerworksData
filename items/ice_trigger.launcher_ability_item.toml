@@ -1,0 +1,39 @@
+item_rarity = "Rare"
+tags = ["ability", "module", "trigger", "ranged", "ice"]
+# The launcher selects the base projectile resource fired by this ability.
+# 发射器选择该能力发射的基础抛射体资源。
+can_use_alone = false
+max_durability = 0.0
+projectile_count_min = 5
+projectile_count_max = 10
+projectile_angle_jitter_degrees = 7.0
+projectile_speed_multiplier_min = 0.85
+projectile_speed_multiplier_max = 1.25
+projectile_scale_min = 0.75
+projectile_scale_max = 1.3
+spawn_interval_ticks = 1
+random_emission_point = true
+parallel_emission = true
+
+[emission_rect_size]
+x = 56.0
+y = 36.0
+
+[emission_rect_offset]
+x = 0.0
+y = 0.0
+
+[display_name]
+target_pack_id = "{@packId}"
+resource_id = "ice_trigger"
+resource_type = "strings"
+
+[description]
+target_pack_id = "{@packId}"
+resource_id = "ice_trigger_description"
+resource_type = "strings"
+
+[projectile]
+target_pack_id = "{@packId}"
+resource_id = "ice"
+resource_type = "projectile"
