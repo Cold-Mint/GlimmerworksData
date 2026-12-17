@@ -10,10 +10,10 @@ resource_type = "composable_item"
 
 [[abilities]]
 target_pack_id = "{@packId}"
-resource_id = "hand_mining"
-resource_type = "mining_ability_item"
+resource_id = "hand_melee"
+resource_type = "melee_ability_item"
 
 [[abilities]]
 target_pack_id = "{@packId}"
-resource_id = "hand_melee"
-resource_type = "melee_ability_item"
+resource_id = "hand_mining"
+resource_type = "mining_ability_item"

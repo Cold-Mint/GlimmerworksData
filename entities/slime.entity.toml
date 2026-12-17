@@ -44,15 +44,6 @@ y = 14.0
 [sprite_size]
 x = 14.0
 y = 14.0
-[skeleton]
-target_pack_id = "{@packId}"
-resource_id = "slime"
-resource_type = "skeleton"
-
-[skeletal_animation]
-target_pack_id = "{@packId}"
-resource_id = "slime"
-resource_type = "skeletal_animation"
 
 [display_name]
 target_pack_id = "{@packId}"
