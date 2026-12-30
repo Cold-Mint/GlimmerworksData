@@ -1,0 +1,5 @@
+data = ""
+[target]
+target_pack_id = "{@packId}"
+resource_id = "primitive"
+resource_type = "dimension"

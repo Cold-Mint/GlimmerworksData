@@ -1,0 +1,42 @@
+allow_as_starting = true
+max_land_height_normalized = 0.7
+min_land_height_normalized = 0.3
+ocean_height_normalized = 0.4
+surface_noise_y_sampling = 0
+min_y = 0
+
+[surface_noise_ref]
+target_pack_id = "{@packId}"
+resource_id = "primitive_surface"
+resource_type = "noise"
+
+[temperature_noise_ref]
+target_pack_id = "{@packId}"
+resource_id = "primitive_temperature"
+resource_type = "noise"
+
+[weirdness_noise_ref]
+target_pack_id = "{@packId}"
+resource_id = "primitive_weirdness"
+resource_type = "noise"
+
+[humidity_noise_ref]
+target_pack_id = "{@packId}"
+resource_id = "primitive_humidity"
+resource_type = "noise"
+
+[[biome_list]]
+target_pack_id = "{@packId}"
+resource_id = "underground"
+resource_type = "biome"
+
+[[biome_list]]
+target_pack_id = "{@packId}"
+resource_id = "grassland"
+resource_type = "biome"
+
+[[biome_list]]
+target_pack_id = "{@packId}"
+resource_id = "desert"
+resource_type = "biome"
+

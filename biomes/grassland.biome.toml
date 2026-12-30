@@ -1,0 +1,10 @@
+humidity = 0.55
+temperature = 0.5
+weirdness = 0.5
+surface_proximity = 0.5
+elevation = 0.5
+strictness_humidity = 1.0
+strictness_temperature = 1.0
+strictness_weirdness = 1.0
+strictness_surface_proximity = 3.0
+strictness_elevation = 1.0
